@@ -2,7 +2,7 @@
   "slug": "massachusetts-resources-guide",
   "state": "Massachusetts",
   "guideName": "Massachusetts Resources Guide",
-  "title": "Massachusetts Resources Guide | Boston, Worcester, Springfield, Lowell and Lawrence",
+  "title": "Massachusetts Resources Guide: Boston, Lowell and Lawrence",
   "description": "Find food, shelter, housing, health care, legal help, veterans benefits and jobs across Massachusetts. Includes phone numbers, hours and walk-in locations.",
   "h1": "Find Help & Resources in Boston, Worcester, Springfield, Lowell & Lawrence, Massachusetts",
   "lead": "Statewide help and local services in Boston, Worcester, Springfield, Lowell and Lawrence. Tap any item to see what it is, its hours, and how to reach it.",
@@ -39,43 +39,6 @@
     {
       "id": "lawrence",
       "name": "Lawrence"
-    }
-  ],
-  "menu": [
-    {
-      "state": "Arizona",
-      "slug": "az-resource-guide",
-      "area": "Phoenix & Tempe"
-    },
-    {
-      "state": "California",
-      "slug": "california-resources-guide",
-      "area": "Los Angeles area"
-    },
-    {
-      "state": "Nevada",
-      "slug": "nevada-resources-guide",
-      "area": "Las Vegas"
-    },
-    {
-      "state": "Colorado",
-      "slug": "colorado-resources-guide",
-      "area": "Denver & Colorado Springs"
-    },
-    {
-      "state": "New York",
-      "slug": "new-york-resources-guide",
-      "area": "New York City"
-    },
-    {
-      "state": "New Mexico",
-      "slug": "new-mexico-resources-guide",
-      "area": "Albuquerque & Santa Fe"
-    },
-    {
-      "state": "Massachusetts",
-      "slug": "massachusetts-resources-guide",
-      "area": "Boston, Worcester, Springfield, Lowell & Lawrence"
     }
   ],
   "urgent": [
@@ -2222,5 +2185,28 @@
       "style": "cards"
     }
   },
-  "searchAllTabs": true
+  "searchAllTabs": true,
+  "keywords": [
+    "Massachusetts resources",
+    "Massachusetts resource guide",
+    "Boston resources",
+    "Worcester resources",
+    "Springfield resources",
+    "Lowell resources",
+    "Lawrence resources",
+    "food assistance Massachusetts",
+    "shelter Massachusetts",
+    "emergency shelter Boston",
+    "housing help Massachusetts",
+    "legal aid Massachusetts",
+    "veterans assistance Massachusetts",
+    "jobs help Massachusetts",
+    "health care assistance Massachusetts"
+  ],
+  "contributors": [
+    {
+      "github": "SHOOP111",
+      "work": "Researched and wrote the Massachusetts listings for Boston, Worcester, Springfield and statewide services, and the Lowell and Lawrence listings."
+    }
+  ]
 }

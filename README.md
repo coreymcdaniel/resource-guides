@@ -1,5 +1,7 @@
 # State Resource Guides
 
+> **Please follow the [shared template](template/README.md) for any of your work to count.**
+
 Free, large-print guides that help people find assistance and outreach in their state and city. The guides list food banks, free meals, shelter, showers, warming and cooling places, health care, jobs, benefits, legal help, veterans assistance and other local services, with addresses, hours, phone numbers and official links.
 
 These guides are for **people who need help and services**. They are separate from [Startup Funding](https://github.com/coreymcdaniel/government-funding-pathways), which is about financial services, government and startup funding, starting a business, organizing money and building financial security.
@@ -35,7 +37,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how to help, or reply in the [help wa
 
 ## Shared template for new guides
 
-New state guides must be built from one data file per state with the shared template, so they use the same design as the existing guides, including the glass style, icons, need buttons, tabs and cards. The template instructions give the page structure, icon list, required fields and a filled-in example. See [template/README.md](template/README.md) for how to add a state. Run `node scripts/build-guides.mjs` to check the data and write the guide folder, then `node scripts/build-pages.mjs` to update the GitHub Pages copy in `docs/`.
+New state guides must be built from one data file per state with the shared template, so they use the same design as the existing guides, including the glass style, icons, need buttons, tabs and cards. The template instructions give the page structure, icon list, required fields and a filled-in example. See [template/README.md](template/README.md) for how to add a state. Run `node scripts/build-guides.mjs` to check the data and write the guide folder. It also updates the GitHub Pages copy in `docs/`. Every guide has the same header, menu, search and footer. The "More State Resources" menu and the Other State Guides section near the bottom of each guide list every state guide in alphabetical order, from the list in `data/guides.json`. The search on each guide only searches that guide's own listings.
 
 ## What belongs here, and what belongs in Startup Funding
 

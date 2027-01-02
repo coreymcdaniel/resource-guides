@@ -1,0 +1,62 @@
+{
+  "_comment": "The one list of state guides. The build uses it for the More State Resources menu and the Other State Guides section on every guide. Add a new state here once, and it appears on every guide in alphabetical order. Set liveOnCoreySite to true only when the guide is published on coreymcdaniel.com. Until then, links to it go to its GitHub Pages copy.",
+  "pagesUrl": "https://coreymcdaniel.github.io/resource-guides/",
+  "guides": [
+    {
+      "state": "Arizona",
+      "slug": "az-resource-guide",
+      "area": "Phoenix & Tempe",
+      "liveOnCoreySite": true,
+      "translations": [
+        {
+          "lang": "es",
+          "label": "Español",
+          "slug": "es/az-resource-guide",
+          "liveOnCoreySite": true
+        },
+        {
+          "lang": "ru",
+          "label": "Русский",
+          "slug": "ru/az-resource-guide",
+          "liveOnCoreySite": true
+        }
+      ]
+    },
+    {
+      "state": "California",
+      "slug": "california-resources-guide",
+      "area": "Los Angeles area",
+      "liveOnCoreySite": true
+    },
+    {
+      "state": "Nevada",
+      "slug": "nevada-resources-guide",
+      "area": "Las Vegas",
+      "liveOnCoreySite": true
+    },
+    {
+      "state": "Colorado",
+      "slug": "colorado-resources-guide",
+      "area": "Denver & Colorado Springs",
+      "liveOnCoreySite": true
+    },
+    {
+      "state": "New York",
+      "slug": "new-york-resources-guide",
+      "area": "New York City",
+      "liveOnCoreySite": true
+    },
+    {
+      "state": "New Mexico",
+      "slug": "new-mexico-resources-guide",
+      "area": "Albuquerque & Santa Fe",
+      "liveOnCoreySite": true
+    },
+    {
+      "state": "Massachusetts",
+      "slug": "massachusetts-resources-guide",
+      "area": "Boston, Worcester, Springfield, Lowell & Lawrence",
+      "liveOnCoreySite": false
+    }
+  ]
+}

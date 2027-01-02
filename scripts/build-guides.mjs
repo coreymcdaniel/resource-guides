@@ -13,13 +13,16 @@
  * Run:   node scripts/build-guides.mjs           (checks the data, writes the pages)
  *        node scripts/build-guides.mjs --check   (checks only, writes nothing;
  *                                                 exits 1 if a page is out of date)
- * Then:  node scripts/build-pages.mjs            (updates docs/ for GitHub Pages)
+ * It then runs scripts/build-pages.mjs, so docs/ (the GitHub Pages copy) is updated too.
+ * With --check it also checks that docs/ is up to date.
  * No dependencies. Needs Node 18 or newer.
  */
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
+import { spawnSync } from "node:child_process";
+import { loadGuides, menuHtml, otherGuidesHtml, OTHER_GUIDES_CSS } from "./guide-list.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CHECK = process.argv.includes("--check");
@@ -205,7 +208,19 @@ function validate(file, data) {
       if (!ok) err(file, where, '"hours_schedule" must be {"always": true} or {"weekly": [[day, startMinute, endMinute], ...]} with day 0 = Sunday');
     }
   });
-  if (data.menu !== undefined && (!Array.isArray(data.menu) || data.menu.some((m) => !isText(m.state) || !isText(m.slug) || !isText(m.area)))) err(file, "menu", "must be a list of {state, slug, area}");
+  if (!isText(data.title)) err(file, "title", "is required: the SEO page title, such as \"Ohio Resources Guide: Columbus and Cleveland Help\"");
+  else if (data.title.length > 70) err(file, "title", "is " + data.title.length + " characters. Keep it to 70 or fewer so search results show all of it");
+  if (isText(data.description) && (data.description.length < 50 || data.description.length > 170)) err(file, "description", "is " + data.description.length + " characters. Write a meta description of 50 to 170 characters that says what the guide covers");
+  if (!Array.isArray(data.keywords) || data.keywords.length < 3) err(file, "keywords", "is required: a list of at least 3 search phrases for this state, such as \"Ohio resources\" or \"food assistance Columbus\"");
+  else if (data.keywords.some((k) => !isText(k))) err(file, "keywords", "must be a list of text phrases");
+  if (data.contributors !== undefined) {
+    if (!Array.isArray(data.contributors)) err(file, "contributors", "must be a list of {github, work}");
+    else data.contributors.forEach((c, i) => {
+      if (!c || !isText(c.github) || !/^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$/.test(c.github)) err(file, "contributors[" + i + "]", "needs the contributor's GitHub username in \"github\"");
+      if (!c || !isText(c.work)) err(file, "contributors[" + i + "]", "needs \"work\": a short description of what this person did");
+    });
+  }
+  if (data.menu !== undefined) err(file, "menu", "is no longer used. The More State Resources menu and the Other State Guides section are built from data/guides.json. Remove menu from this file");
   if (data.tabs !== undefined) {
     if (!data.tabs || typeof data.tabs !== "object" || Array.isArray(data.tabs)) err(file, "tabs", "must be an object such as {\"help\": {\"label\": \"🛏️ Shelter & Safety\", \"heading\": \"Shelter & Safety\"}}");
     else for (const [t, v] of Object.entries(data.tabs)) {
@@ -374,6 +389,20 @@ function reportHtml(data, listings) {
     "</form></section>";
 }
 
+const escAttr = esc;
+function contributorItem(c, where) {
+  const user = esc(c.github);
+  return '<li class="contrib"><img src="https://github.com/' + user + '.png?size=104" alt="" width="52" height="52" loading="lazy" decoding="async">' +
+    '<span><a class="who" href="https://github.com/' + user + '">@' + user + '</a>' +
+    '<span class="did">' + esc(c.work) + "</span>" + (where ? '<span class="where">' + esc(where) + "</span>" : "") + "</span></li>";
+}
+function contributorsHtml(list) {
+  if (!list.length) return "";
+  return '<section class="contributors glass" id="contributors" aria-labelledby="contribh"><h2 id="contribh">Contributors</h2>\n' +
+    "<p>Thank you to everyone who helped with this guide.</p>\n<ul class=\"contrib-list\">\n" +
+    list.map((c) => contributorItem(c)).join("\n") + "\n</ul></section>";
+}
+
 function render(data, assets) {
   const slug = data.slug;
   const listings = data.listings;
@@ -381,12 +410,13 @@ function render(data, assets) {
   const T = tabsFor(data);
   const tabs = TAB_IDS.filter((t) => byTab(t).length);
   const dirStyle = !(((data.tabs || {}).dir || {}).style === "cards");
-  const canonical = "https://coreymcdaniel.com/" + slug + "/";
+  // A guide that is not on coreymcdaniel.com yet points search engines to its GitHub Pages copy.
+  const canonical = data.liveOnCoreySite ? "https://coreymcdaniel.com/" + slug + "/" : guideList.pagesUrl + slug + "/";
+  const ogImage = data.ogImage || (data.liveOnCoreySite ? "https://coreymcdaniel.com/images/" : guideList.pagesUrl + "images/") + slug + "-og.jpg";
   const guideName = data.guideName;
   const checked = longDate(data.checked);
 
-  const menu = data.menu || [];
-  const stateLinks = menu.map((m) => "<a" + (m.slug === slug ? ' aria-current="page"' : "") + ' href="/' + esc(m.slug) + '/"><b>' + esc(m.state) + "</b><small>" + esc(m.area) + "</small></a>").join("");
+  const stateLinks = menuHtml(guideList, slug);
 
   const needTabs = data.searchAllTabs ? TAB_IDS : ["help"];
   const usedNeeds = new Set(listings.filter((l) => needTabs.includes(l.tab || "help")).flatMap((l) => l.needs || []));
@@ -448,6 +478,9 @@ function render(data, assets) {
       {
         "@type": "WebPage", "@id": canonical, url: canonical, name: data.h1, isPartOf: { "@id": "https://coreymcdaniel.com/#website" },
         dateModified: data.modified || data.checked, inLanguage: "en-US",
+        description: data.description, keywords: (data.keywords || []).join(", "),
+        about: { "@type": "State", name: data.state }, spatialCoverage: { "@type": "AdministrativeArea", name: data.state },
+        ...((data.contributors || []).length ? { contributor: data.contributors.map((c) => ({ "@type": "Person", name: c.github, url: "https://github.com/" + c.github })) } : {}),
         breadcrumb: { "@type": "BreadcrumbList", itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: "https://coreymcdaniel.com/" },
           { "@type": "ListItem", position: 2, name: guideName, item: canonical },
@@ -469,13 +502,16 @@ function render(data, assets) {
     GEO_REGION: esc(data.geoRegion || ""),
     GEO_PLACE: esc(data.geoPlace || ""),
     OG_TITLE: esc(guideName + ": " + data.h1),
-    OG_IMAGE: esc(data.ogImage || "https://coreymcdaniel.com/images/" + slug + "-og.jpg"),
+    OG_IMAGE: esc(ogImage),
+    KEYWORDS: esc((data.keywords || []).join(", ")),
     OG_ALT: esc(data.ogAlt || guideName),
     MODIFIED: esc(data.modified || data.checked),
     LDJSON: JSON.stringify(ld).replace(/</g, "\\u003c"),
     SLUG: slug,
     CSS: assets.css, THEME: assets.theme, JS: assets.js,
     STATE_LINKS: stateLinks,
+    CONTRIBUTORS: contributorsHtml(data.contributors || []),
+    OTHER_GUIDES: otherGuidesHtml(guideList, slug, "en", guideList.pagesUrl),
     GUIDE_NAME: esc(guideName),
     H1: esc(data.h1),
     LEAD: esc(data.lead),
@@ -511,10 +547,11 @@ function render(data, assets) {
 
 // ---------- main ----------
 const dataDir = join(ROOT, "data");
-const files = existsSync(dataDir) ? readdirSync(dataDir).filter((f) => f.endsWith(".json")).sort() : [];
+const files = existsSync(dataDir) ? readdirSync(dataDir).filter((f) => f.endsWith(".json") && f !== "guides.json").sort() : [];
 if (!files.length) { console.error("No data files found in data/."); process.exit(1); }
 
-const css = readFileSync(join(ROOT, "template", "assets", "guide.css"));
+const guideList = loadGuides(ROOT);
+const css = Buffer.concat([readFileSync(join(ROOT, "template", "assets", "guide.css")), Buffer.from(OTHER_GUIDES_CSS)]);
 const js = readFileSync(join(ROOT, "template", "assets", "guide.js"));
 const theme = readFileSync(join(ROOT, "template", "assets", "theme.js"));
 const assets = { css: "guide." + fingerprint(css) + ".css", js: "guide." + fingerprint(js) + ".js", theme: "theme." + fingerprint(theme) + ".js" };
@@ -532,6 +569,16 @@ for (const f of files) {
   }
   validate(file, data);
   outputs.push({ file, data });
+}
+
+// The shared list of guides must name every guide built from data, with the same liveOnCoreySite value.
+for (const { file, data } of outputs) {
+  const g = guideList.guides.find((x) => x.slug === data.slug);
+  if (!g) err(file, "slug", data.slug + " is not in data/guides.json. Add it there so it appears in the More State Resources menu and the Other State Guides section");
+  else if (typeof data.liveOnCoreySite === "boolean" && g.liveOnCoreySite !== data.liveOnCoreySite) err(file, "liveOnCoreySite", "does not match data/guides.json");
+}
+for (const g of guideList.guides) {
+  if (!existsSync(join(ROOT, g.slug, "index.html")) && !outputs.some((o) => o.data.slug === g.slug)) err("data/guides.json", g.slug, "has no guide folder");
 }
 
 if (errors.length) {
@@ -567,5 +614,12 @@ for (const { file, data } of outputs) {
   for (const [rel, buf] of wanted) { mkdirSync(dirname(join(dir, rel)), { recursive: true }); writeFileSync(join(dir, rel), buf); }
   console.log("Wrote " + data.slug + "/ from " + file + " (" + data.listings.length + " listings).");
 }
+const nav = spawnSync(process.execPath, [join(ROOT, "scripts", "sync-guide-nav.mjs"), ...(CHECK ? ["--check"] : [])], { stdio: "inherit" });
+if (nav.status !== 0) process.exit(nav.status || 1);
+const contrib = spawnSync(process.execPath, [join(ROOT, "scripts", "sync-contributors.mjs"), ...(CHECK ? ["--check"] : [])], { stdio: "inherit" });
+if (contrib.status !== 0) process.exit(contrib.status || 1);
+// Keep docs/ (the GitHub Pages copy) in step with the guides.
 if (stale) process.exit(1);
-if (!CHECK) console.log("Next: node scripts/build-pages.mjs");
+const pages = spawnSync(process.execPath, [join(ROOT, "scripts", "build-pages.mjs"), ...(CHECK ? ["--check"] : [])], { stdio: "inherit" });
+if (pages.status !== 0) process.exit(pages.status || 1);
+if (!CHECK) console.log("docs/ was updated too.");

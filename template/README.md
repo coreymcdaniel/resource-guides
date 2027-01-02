@@ -1,5 +1,7 @@
 # Guide template
 
+> **Please follow the [shared template](README.md) for any of your work to count.**
+
 Every new state guide is built with this template. Contributors must use it. Please do not hand-build a page or use a different design. The template gives every guide the same look and layout as the guides already on coreymcdaniel.com, such as the [Arizona guide](https://coreymcdaniel.com/az-resource-guide/) and the [Colorado guide](https://coreymcdaniel.com/colorado-resources-guide/). You write one data file for the state, and the build creates the page. You do not need to write any HTML, CSS or JavaScript.
 
 The Massachusetts guide in [data/massachusetts-resources-guide.json](../data/massachusetts-resources-guide.json) is a complete example. Copy it and change the details.
@@ -11,7 +13,10 @@ The Massachusetts guide in [data/massachusetts-resources-guide.json](../data/mas
 - template/assets/guide.js: the shared script, based on the script of the existing guides, with the city filter and search across tabs added.
 - template/assets/theme.js: applies the saved light or dark mode and text size before the page is shown.
 - data/STATE-resources-guide.json: one data file per state.
-- scripts/build-guides.mjs: checks the data and writes the guide folder at the top of the repository.
+- data/guides.json: the one list of all state guides. The build uses it for the "More State Resources" menu and the Other State Guides section on every guide.
+- scripts/sync-guide-nav.mjs: updates the menu and the Other State Guides section on the six guides copied from coreymcdaniel.com, and on the Spanish and Russian Arizona guides, from data/guides.json.
+- scripts/build-pages.mjs: updates the GitHub Pages copy in docs/.
+- scripts/build-guides.mjs: checks the data and writes the guide folder at the top of the repository. It then updates the menus on the other guides and the GitHub Pages copy in docs/, so you only need this one command.
 
 Do not edit the generated page in the guide folder. The next build replaces it. Change the data file or the shared template instead.
 
@@ -29,7 +34,19 @@ The build always creates the page in this order. Please keep it.
 8. **Result count and tools.** "Showing N items", the "Open now only" button when some listings have confirmed hours, and "Print a list".
 9. **Listings.** The heading of the chosen tab, a short note, then expandable glass cards.
 10. **Report a problem.** The reporting form once the guide is on coreymcdaniel.com. Until then, a note links to GitHub issues and to the form on a guide that is already there.
-11. **About This Guide, footer and back to top button.**
+11. **About This Guide.**
+12. **Other State Guides.** A glass section with a link to every state guide, in alphabetical order, plus the Spanish and Russian versions of a guide where they exist. The guide you are on is marked "You are here".
+13. **Footer and back to top button.**
+
+## Header, menu, search and footer
+
+Every guide uses the same header, menu, search and footer. The template creates them, and contributors should not change them or replace them with their own.
+
+- **Header.** The top bar is the same on every guide: the link back to CoreyMcDaniel.com, the "More State Resources" menu, the text size button and the light and dark mode button. The Arizona guide also has language links, because it is available in Spanish and Russian.
+- **Menu.** "More State Resources" lists every state guide in alphabetical order and marks the guide you are on. The list comes from data/guides.json, so a new state appears on every guide after the build. Do not add a "menu" list to a state data file. The build stops if you do.
+- **Links to other states.** The Other State Guides section near the bottom lists the same guides in the same order, with the cities each guide covers. Where a guide has other language versions, it also links to them. A guide that is not on coreymcdaniel.com yet is linked at its GitHub Pages copy, so no link leads to a missing page. When the guide is published on coreymcdaniel.com, change its "liveOnCoreySite" to true in data/guides.json and run the build.
+- **Search.** The search box only searches the listings on that guide's own page. It does not search other states. The search box, the "What do you need right now?" buttons, the tabs, the category filters and the city filter all come from the template, and the categories, tabs and cities they show come from that state's own data file. You can change the example words in the search box with "searchPlaceholder" so they fit the state.
+- **Footer.** The footer has the note about when the listings were checked, a reminder that hours can change, the sources, and the copyright line. You can set the note and sources with "footer" in the data file. The layout stays the same.
 
 ## The glass look
 
@@ -140,7 +157,9 @@ Top of the file:
 |---|---|---|
 | slug | yes | Folder name, ending in -guide, the same as the file name |
 | state, guideName | yes | State name and guide name |
-| title, description | yes | Page title and search description |
+| title, description | yes | SEO page title (70 characters or fewer) and meta description (50 to 170 characters) |
+| keywords | yes | At least 3 search phrases for this state, used in the keywords tag and the structured data |
+| contributors | when others helped | People who helped with the guide, each with a GitHub username (`github`) and a short description of their work (`work`) |
 | h1, lead | yes | Heading and short introduction |
 | areaLabel | yes | Cities covered, shown under the introduction |
 | checked | yes | Date the listings were checked, as 2026-12-31 |
@@ -151,7 +170,7 @@ Top of the file:
 | cities | for several cities | Cities in the guide, each with an "id" and a "name" |
 | tabs | when renaming tabs | Labels, headings and notes for the tabs |
 | searchAllTabs | recommended | true when tabs group listings by type of help |
-| menu | yes | States shown in "More State Resources" |
+
 | credits | yes | Names shown under the introduction |
 | about, footer, listNote, printNumbers | recommended | Text for the About section, the footer, the note above the list and the printed numbers |
 
@@ -207,12 +226,31 @@ Each listing:
 
 1. Copy data/massachusetts-resources-guide.json to data/STATE-resources-guide.json and change the state details.
 2. Replace the listings with the new state's listings. Keep the official source, contact details, city and check date for each one.
-3. Add the new state to the "menu" list, and add it to the "menu" list of the other data files so it appears in "More State Resources".
-4. Run node scripts/build-guides.mjs, then node scripts/build-pages.mjs.
+3. Add the new state to data/guides.json, with its state name, folder name, area and "liveOnCoreySite": false. You only add it once. The build puts it in the "More State Resources" menu and the Other State Guides section of every guide, in alphabetical order.
+4. Run node scripts/build-guides.mjs. It builds the new guide, updates the menus on the other guides and updates docs/.
 5. Open the docs/ folder with a local web server and check the page on a computer and a phone, in light and dark mode and with larger text. Try the search, need buttons, tabs, filters and cards.
 6. Include desktop and phone screenshots in your pull request.
+7. **Last step, required before a guide is merged:** add SEO for the state. Fill in `title`, `description` and `keywords` in the data file with a page title, a short description and search phrases that match what the guide covers.
 
-If the data has a problem, the build stops and lists each problem with the file, the listing and the field. node scripts/build-guides.mjs --check checks the data and confirms that the generated pages are up to date without writing anything.
+If the data has a problem, the build stops and lists each problem with the file, the listing and the field. node scripts/build-guides.mjs --check checks the data and confirms that the generated pages, the menus on the other guides and docs/ are up to date without writing anything.
+
+## SEO
+
+SEO is the last required step before a guide is merged. Fill in these fields in the data file, using only what the guide covers:
+
+- `title`: the page title shown in search results, 70 characters or fewer. For example, "Massachusetts Resources Guide: Boston, Lowell and Lawrence".
+- `description`: the meta description, 50 to 170 characters, saying what help the guide lists and where.
+- `keywords`: at least 3 search phrases people might use, such as the state and city names with the kinds of help listed.
+
+The template uses them for the page title, meta description, keywords tag, Open Graph and Twitter tags, and the structured data. It also adds the canonical link, the share image and a list of the guide's listings. While a guide is not on coreymcdaniel.com, the canonical link points to its GitHub Pages copy.
+
+## Contributors
+
+List everyone outside the project who helped with a guide in `contributors` in the data file, with their GitHub username and a short description of their work. The build shows each person with their GitHub avatar and username in the Contributors section of the guide, adds them to the contributors area of the overview page, and keeps CONTRIBUTORS.md in sync. Everyone whose work is merged is added to the contributors list.
+
+## Thank you
+
+If you enjoyed this work and like helping nonprofits, you are welcome to star this repository and follow [@coreymcdaniel](https://github.com/coreymcdaniel) on GitHub.
 
 ## Spreadsheet files
 

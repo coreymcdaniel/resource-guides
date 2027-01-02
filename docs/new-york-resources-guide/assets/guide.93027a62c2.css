@@ -1,9 +1,9 @@
 /*!
- * colorado-resources-guide/assets/guide.b484e1c3ff.css | coreymcdaniel.com
+ * new-york-resources-guide/assets/guide.a961d9cbfd.css | coreymcdaniel.com
  * Author: Corey McDaniel | https://coreymcdaniel.com
  * Copyright (c) 2026 Corey McDaniel | See LICENSE
  */
-@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(../../assets/fonts/inter-latin-wght-normal.woff2) format("woff2")}
 :root{--fs:20px;--bg:#0d1117;--ink:#f4f5f7;--soft:#c3c9d4;--muted:#9aa3b2;--accent:#f2b544;--accent-ink:#1a1405;
 --edge:rgba(255,255,255,.14);--edge2:rgba(255,255,255,.22);--hi:rgba(255,255,255,.18)}
 *{box-sizing:border-box}
@@ -270,16 +270,23 @@ html[data-theme=light] .pbadge{color:#8a5300;border-color:#8a5300}
 .ditem,#sec-free .item,#sec-cheap .item{content-visibility:auto;contain-intrinsic-size:auto 190px}
 [hidden]{display:none!important}
 
-/* ---------- additions for guides built from template/ ---------- */
-.citypick{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 2px}
-.citypick label{font-weight:700}
-.citypick select{max-width:100%;min-width:0;font:inherit;font-size:1rem;padding:11px 14px;min-height:46px;border-radius:12px;border:1px solid var(--edge2);background:rgba(0,0,0,.28);color:var(--ink)}
-.citypick select option{color:#111;background:#fff}
-html[data-theme=light] .citypick select{background:#fff}
-.arealine{display:block;font-size:.85rem;font-weight:700;color:var(--accent);margin-top:2px}
-.sources{margin:12px 0 0;font-size:.92rem;color:var(--soft)}
-.sources a{margin-right:4px}
-.report-note .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
-.tabs.tabs-1{grid-template-columns:1fr}
-.tabs.tabs-2{grid-template-columns:repeat(2,1fr)}
-.tabs.tabs-3{grid-template-columns:repeat(3,1fr)}
+/* ---------- other state guides, near the bottom of every guide ---------- */
+.otherguides{margin-top:28px;border-radius:24px;padding:26px}
+.otherguides h2{margin:0 0 10px;font-weight:800;font-size:1.4rem}
+.otherguides p{margin:0 0 14px;color:var(--soft)}
+.og-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.og-grid li{display:flex;flex-direction:column;gap:6px}
+.og-link{display:block;position:relative;padding:12px 14px;border-radius:16px;border:1px solid var(--edge2);background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.025));box-shadow:inset 0 1px 0 var(--hi),0 6px 18px rgba(0,0,0,.22);color:var(--ink);text-decoration:none;line-height:1.3}
+a.og-link:hover,a.og-link:focus-visible{border-color:var(--accent);transform:translateY(-1px)}
+.og-link b{display:block;font-size:1rem}
+.og-link small{display:block;color:var(--muted);font-size:.82rem;font-weight:500}
+.og-here{border-color:rgba(242,181,68,.55);background:linear-gradient(160deg,rgba(242,181,68,.16),rgba(242,181,68,.05))}
+.og-tag{display:inline-block;margin-top:6px;font-size:.75rem;font-weight:700;color:var(--accent)}
+.og-langs{font-size:.82rem;color:var(--muted);padding:0 4px}
+.og-langs a{color:var(--soft);font-weight:600;margin-right:6px}
+.og-langs [aria-current=page]{color:var(--ink);font-weight:700;margin-right:6px}
+.otherguides .og-all{margin:14px 0 0}
+.otherguides .og-all a{color:var(--soft);font-weight:700}
+html[data-theme=light] .og-link{background:linear-gradient(160deg,rgba(255,255,255,.92),rgba(255,255,255,.7));box-shadow:inset 0 1px 0 var(--hi),0 6px 16px rgba(40,40,60,.08)}
+@media (prefers-reduced-motion:no-preference){.og-link{transition:border-color .2s,transform .2s}}
+@media print{.otherguides{display:none!important}}

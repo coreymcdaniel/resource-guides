@@ -8,9 +8,11 @@ Thank you to everyone who helps with the state resource guides. This list credit
 
 ## Contributors
 
+<!-- contributors:start -->
 ### Massachusetts
 
-- [@SHOOP111](https://github.com/SHOOP111): Massachusetts guide for Boston, Worcester, Springfield and statewide services ([#2](https://github.com/coreymcdaniel/resource-guides/pull/2))
+- [@SHOOP111](https://github.com/SHOOP111): Researched and wrote the Massachusetts listings for Boston, Worcester, Springfield and statewide services, and the Lowell and Lawrence listings.
+<!-- contributors:end -->
 
 When your pull request is merged, or when a resource, correction or idea you suggest in an issue is used, you will be added here by name or GitHub handle.
 

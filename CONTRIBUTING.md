@@ -1,5 +1,7 @@
 # Contributing to the State Resource Guides
 
+> **Please follow the [shared template](template/README.md) for any of your work to count.**
+
 Thank you for helping. These guides point people to assistance and outreach in their state and city, such as veterans assistance, food, shelter, housing, health care, jobs, benefits and legal help. You do not need to be a developer to contribute.
 
 Please keep this project about help and local services for people in need. Financial services, startup funding, starting a business, organizing money and investing basics belong in [Startup Funding](https://github.com/coreymcdaniel/government-funding-pathways).
@@ -35,7 +37,13 @@ New guides must use the shared template. Please do not hand-build a page or use 
 
 The [template instructions](template/README.md) list the page structure in order, the icon list, the required fields, how to organize tabs and categories, and a filled-in example. The build checks the data and stops with a clear message if something is missing, such as a source, a check date or an icon for a category.
 
+Every guide has the same header, menu, search and footer, and the template creates them. Please do not change them. The "More State Resources" menu and the Other State Guides section near the bottom of each guide list every state guide in alphabetical order. Both come from [data/guides.json](data/guides.json). When you add a new state, add it to that file once, and the build adds it to every guide. The search box only searches the listings on that guide's own page, and the categories, tabs and city filter come from that state's data.
+
 If you have an idea for a different or better design, please share it in an issue so we can discuss it before making changes to a guide.
+
+## SEO
+
+The last required step before a guide is merged is adding SEO for that state: a page title, a meta description and keywords that match the work done. See the [template instructions](template/README.md#seo).
 
 ## Please document everything well
 
