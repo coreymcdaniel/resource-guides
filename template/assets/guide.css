@@ -273,7 +273,7 @@ html[data-theme=light] .pbadge{color:#8a5300;border-color:#8a5300}
 /* ---------- additions for guides built from template/ ---------- */
 .citypick{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 2px}
 .citypick label{font-weight:700}
-.citypick select{font:inherit;font-size:1rem;padding:11px 14px;min-height:46px;border-radius:12px;border:1px solid var(--edge2);background:rgba(0,0,0,.28);color:var(--ink)}
+.citypick select{max-width:100%;min-width:0;font:inherit;font-size:1rem;padding:11px 14px;min-height:46px;border-radius:12px;border:1px solid var(--edge2);background:rgba(0,0,0,.28);color:var(--ink)}
 .citypick select option{color:#111;background:#fff}
 html[data-theme=light] .citypick select{background:#fff}
 .arealine{display:block;font-size:.85rem;font-weight:700;color:var(--accent);margin-top:2px}

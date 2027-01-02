@@ -3,7 +3,7 @@
  * Author: Corey McDaniel | https://coreymcdaniel.com
  * Copyright (c) 2026 Corey McDaniel | See LICENSE
  */
-@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(../../assets/fonts/inter-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin-wght-normal.woff2) format("woff2")}
 :root{--fs:20px;--bg:#0d1117;--ink:#f4f5f7;--soft:#c3c9d4;--muted:#9aa3b2;--accent:#f2b544;--accent-ink:#1a1405;
 --edge:rgba(255,255,255,.14);--edge2:rgba(255,255,255,.22);--hi:rgba(255,255,255,.18)}
 *{box-sizing:border-box}
@@ -273,7 +273,7 @@ html[data-theme=light] .pbadge{color:#8a5300;border-color:#8a5300}
 /* ---------- additions for guides built from template/ ---------- */
 .citypick{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 2px}
 .citypick label{font-weight:700}
-.citypick select{font:inherit;font-size:1rem;padding:11px 14px;min-height:46px;border-radius:12px;border:1px solid var(--edge2);background:rgba(0,0,0,.28);color:var(--ink)}
+.citypick select{max-width:100%;min-width:0;font:inherit;font-size:1rem;padding:11px 14px;min-height:46px;border-radius:12px;border:1px solid var(--edge2);background:rgba(0,0,0,.28);color:var(--ink)}
 .citypick select option{color:#111;background:#fff}
 html[data-theme=light] .citypick select{background:#fff}
 .arealine{display:block;font-size:.85rem;font-weight:700;color:var(--accent);margin-top:2px}
