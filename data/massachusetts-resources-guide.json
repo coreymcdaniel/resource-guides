@@ -86,6 +86,12 @@
       }
     },
     {
+      "text": "Crisis or suicidal thoughts: call or text 988.",
+      "phones": {
+        "988": "988"
+      }
+    },
+    {
       "text": "For free, confidential referrals any time, call 211. If 211 won’t connect, try 877-211-6277.",
       "phones": {
         "211": "211",
@@ -110,13 +116,14 @@
   "listNote": "Lowell and Lawrence listings checked on January 1, 2027. Statewide and other listings checked on December 31, 2026. Hours can change on holidays. Check before traveling if you can. A listed shelter may be full. Choose a city to see local listings together with statewide help.",
   "printNumbers": [
     "Emergency: 911",
+    "Crisis: call or text 988",
     "Referrals: 211 or 877-211-6277",
     "Boston 311: 311 or 617-635-4500",
     "SafeLink: 877-785-2020",
     "Mass Relay: 711"
   ],
   "about": [
-    "This guide brings together statewide help and local services in Boston, Worcester and Springfield, Massachusetts, including shelter, food, housing, legal help, health care, veterans services and jobs.",
+    "This guide brings together statewide help and local services in Boston, Worcester, Springfield, Lowell and Lawrence, Massachusetts, including shelter, food, housing, legal help, health care, veterans services and jobs.",
     "The Massachusetts listings were researched and written by SHOOP111. Each listing links to its official sources. Addresses, hours and phone numbers come from those sources, and the date they were checked is shown on the page."
   ],
   "footer": "Lowell and Lawrence listings checked on January 1, 2027. Statewide and other listings checked on December 31, 2026. Hours can change on holidays. Check before traveling if you can. A listed shelter may be full. Sources are linked on each listing and include Mass.gov, Mass 211, the City of Boston, the City of Lawrence, the City of Lowell and the organizations listed.",
@@ -130,7 +137,7 @@
       "cities": [
         "state"
       ],
-      "description": "If you are 18 or older, check the state directory for shelter numbers and wheelchair access. Ask the shelter directly about beds and how to get in. Mass 211 can help you find a place to call.",
+      "description": "Ask the shelter directly about beds and how to get in. Mass 211 can help you find a place to call.",
       "needs": [
         "sleep"
       ],
@@ -156,7 +163,8 @@
         }
       ],
       "keywords": "individual single homeless emergency housing accessible bed shelters",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "If you are 18 or older, check the state directory for shelter numbers and wheelchair access."
     },
     {
       "id": "emergency-family-shelter",
@@ -167,7 +175,7 @@
       "cities": [
         "state"
       ],
-      "description": "For Massachusetts residents who are pregnant or have a child under 21. Income must be at or below 115% of the federal poverty guidelines. A qualifying crisis, such as a no-fault eviction or risk of domestic violence, is also required. Ask for a Homeless Coordinator to apply.",
+      "description": "Ask for a Homeless Coordinator to apply.",
       "needs": [
         "sleep",
         "safe"
@@ -186,7 +194,8 @@
         }
       ],
       "keywords": "EA children parents housing pregnancy families homelessness",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "For Massachusetts residents who are pregnant or have a child under 21. Income must be at or below 115% of the federal poverty guidelines. A qualifying crisis, such as a no-fault eviction or risk of domestic violence, is also required."
     },
     {
       "id": "housing-help-for-young-people",
@@ -197,7 +206,7 @@
       "cities": [
         "state"
       ],
-      "description": "Under 25 and staying with friends, at risk of losing your housing or already without a home? Ask Mass 211 for your local youth housing service. You can ask for help in your language.",
+      "description": "Ask Mass 211 for your local youth housing service. You can ask for help in your language.",
       "needs": [
         "sleep"
       ],
@@ -219,7 +228,11 @@
         }
       ],
       "keywords": "couch surfing teen homeless young adult",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Under 25 and staying with friends, at risk of losing your housing or already without a home?",
+      "hours_schedule": {
+        "always": true
+      }
     },
     {
       "id": "safelink-domestic-violence-hotline",
@@ -230,7 +243,7 @@
       "cities": [
         "state"
       ],
-      "description": "Anyone affected by domestic or dating violence can speak confidentially with an advocate. Ask about safety planning, local programs or concerns about someone else. Help is available in English and Spanish, with interpreters in over 130 languages.",
+      "description": "Ask about safety planning, local programs or concerns about someone else. Help is available in English and Spanish, with interpreters in over 130 languages.",
       "needs": [
         "sleep",
         "safe"
@@ -255,7 +268,11 @@
         }
       ],
       "keywords": "safe link abuse family crisis partner",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Anyone affected by domestic or dating violence can speak confidentially with an advocate.",
+      "hours_schedule": {
+        "always": true
+      }
     },
     {
       "id": "southampton-mens-shelter",
@@ -266,7 +283,7 @@
       "cities": [
         "boston"
       ],
-      "description": "For men 18 and older. You can go directly without calling first. The state lists no wheelchair access here.",
+      "description": "You can go directly without calling first. The state lists no wheelchair access here.",
       "needs": [
         "sleep"
       ],
@@ -293,7 +310,11 @@
         }
       ],
       "keywords": "homeless adult bed emergency male man",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "For men 18 and older.",
+      "hours_schedule": {
+        "always": true
+      }
     },
     {
       "id": "woods-mullen-womens-shelter",
@@ -304,7 +325,7 @@
       "cities": [
         "boston"
       ],
-      "description": "For women 18 and older. You can go directly without calling first. The state lists wheelchair access. The city lists the first number for Woods Mullen. The state lists the second, which the city gives to providers making referrals.",
+      "description": "You can go directly without calling first. The state lists wheelchair access. The city lists the first number for Woods Mullen. The state lists the second, which the city gives to providers making referrals.",
       "needs": [
         "sleep"
       ],
@@ -337,7 +358,11 @@
         }
       ],
       "keywords": "homeless adult bed emergency accessible female woman",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "For women 18 and older.",
+      "hours_schedule": {
+        "always": true
+      }
     },
     {
       "id": "boston-night-center",
@@ -348,7 +373,7 @@
       "cities": [
         "boston"
       ],
-      "description": "Overnight drop-in space for men and women. There are no beds. Couples can stay together. People are admitted in order of arrival until the center fills up.",
+      "description": "There are no beds. Couples can stay together. People are admitted in order of arrival until the center fills up.",
       "needs": [
         "sleep"
       ],
@@ -371,7 +396,8 @@
         }
       ],
       "keywords": "nighttime warm shelter homeless",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Overnight drop-in space for men and women."
     },
     {
       "id": "bridge-over-troubled-waters",
@@ -382,7 +408,7 @@
       "cities": [
         "boston"
       ],
-      "description": "Young people in Greater Boston can call about immediate shelter or visit the drop-in center. The city lists ages 14–24. Ask about meals, showers, laundry or the mobile medical van.",
+      "description": "Ask about meals, showers, laundry or the mobile medical van.",
       "needs": [
         "sleep"
       ],
@@ -405,7 +431,8 @@
         }
       ],
       "keywords": "teen youth homeless health food young adults",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Young people in Greater Boston can call about immediate shelter or visit the drop-in center. The city lists ages 14–24."
     },
     {
       "id": "greater-worcester-housing-connection",
@@ -416,7 +443,7 @@
       "cities": [
         "worcester"
       ],
-      "description": "The state lists this shelter for individuals age 18 and older as wheelchair accessible. Call to ask about available beds, arrival times and the intake process.",
+      "description": "Call to ask about available beds, arrival times and the intake process.",
       "needs": [
         "sleep"
       ],
@@ -439,7 +466,8 @@
         }
       ],
       "keywords": "SMOC homeless adult emergency",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "The state lists this shelter for individuals age 18 and older as wheelchair accessible."
     },
     {
       "id": "friends-of-the-homeless-shelter",
@@ -450,7 +478,7 @@
       "cities": [
         "springfield"
       ],
-      "description": "Overnight shelter for men and women 18 and older. Guests have access to showers and laundry. The state lists wheelchair access. Call about beds and arrival times.",
+      "description": "Guests have access to showers and laundry. The state lists wheelchair access. Call about beds and arrival times.",
       "needs": [
         "sleep"
       ],
@@ -473,18 +501,19 @@
         }
       ],
       "keywords": "adult homeless emergency accessible",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Overnight shelter for men and women 18 and older."
     },
     {
       "id": "project-bread-foodsource-hotline",
-      "tab": "help",
+      "tab": "free",
       "name": "Project Bread FoodSource Hotline",
       "category": "Food & Day Services",
       "area": "Statewide",
       "cities": [
         "state"
       ],
-      "description": "Ask for a nearby food pantry, free meals for children or help applying for SNAP. Free and confidential for all Massachusetts residents. Help is available in 180 languages.",
+      "description": "Ask for a nearby food pantry, free meals for children or help applying for SNAP. Help is available in 180 languages.",
       "needs": [
         "food"
       ],
@@ -502,18 +531,19 @@
         }
       ],
       "keywords": "groceries hunger benefits kids children pantries",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Free and confidential for all Massachusetts residents."
     },
     {
       "id": "snap-grocery-benefits",
-      "tab": "help",
+      "tab": "free",
       "name": "SNAP grocery benefits",
       "category": "Food & Day Services",
       "area": "Statewide",
       "cities": [
         "state"
       ],
-      "description": "Press 7 to apply by phone. Eligibility depends on your household, income and certain expenses. The Department of Transitional Assistance has interpreters in over 100 languages.",
+      "description": "Press 7 to apply by phone. The Department of Transitional Assistance has interpreters in over 100 languages.",
       "needs": [
         "food"
       ],
@@ -531,11 +561,12 @@
         }
       ],
       "keywords": "EBT groceries food stamps DTA children",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Eligibility depends on your household, income and certain expenses."
     },
     {
       "id": "wic-nutrition-support",
-      "tab": "help",
+      "tab": "free",
       "name": "WIC nutrition support",
       "category": "Food & Day Services",
       "area": "Statewide",
@@ -568,7 +599,7 @@
     },
     {
       "id": "st-francis-house",
-      "tab": "help",
+      "tab": "free",
       "name": "St. Francis House",
       "category": "Food & Day Services",
       "area": "Boston",
@@ -598,7 +629,7 @@
     },
     {
       "id": "the-mustard-seed",
-      "tab": "help",
+      "tab": "free",
       "name": "The Mustard Seed",
       "category": "Food & Day Services",
       "area": "Worcester",
@@ -628,14 +659,14 @@
     },
     {
       "id": "friendly-house-food-pantry",
-      "tab": "help",
+      "tab": "free",
       "name": "Friendly House food pantry",
       "category": "Food & Day Services",
       "area": "Worcester",
       "cities": [
         "worcester"
       ],
-      "description": "Bring proof of address. The Wall Street pantry serves 01602, 01604, parts of 01605 and 01606. Call to check whether your address is covered.",
+      "description": "Bring proof of address. Call to check whether your address is covered.",
       "needs": [
         "food"
       ],
@@ -658,18 +689,19 @@
         }
       ],
       "keywords": "groceries emergency",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "The Wall Street pantry serves 01602, 01604, parts of 01605 and 01606."
     },
     {
       "id": "friends-of-the-homeless-meals",
-      "tab": "help",
+      "tab": "free",
       "name": "Friends of the Homeless meals",
       "category": "Food & Day Services",
       "area": "Springfield",
       "cities": [
         "springfield"
       ],
-      "description": "Anyone who needs food can come for community meals on Worthington Street. Meals are served every day of the year.",
+      "description": "Meals are served every day of the year.",
       "needs": [
         "food"
       ],
@@ -696,11 +728,12 @@
         }
       ],
       "keywords": "free meals homeless shelter",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Anyone who needs food can come for community meals on Worthington Street."
     },
     {
       "id": "mass-211-service-referrals",
-      "tab": "help",
+      "tab": "cheap",
       "name": "Mass 211 service referrals",
       "category": "Housing & Utilities",
       "area": "Statewide",
@@ -735,18 +768,21 @@
         }
       ],
       "keywords": "childcare heat fuel energy electricity day care family",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "hours_schedule": {
+        "always": true
+      }
     },
     {
       "id": "emergency-housing-costs-raft",
-      "tab": "help",
+      "tab": "cheap",
       "name": "Emergency housing costs (RAFT)",
       "category": "Housing & Utilities",
       "area": "Statewide",
       "cities": [
         "state"
       ],
-      "description": "At risk of losing your home? Ask about help with rent, utilities, a mortgage or moving costs. Income must be below 50% of the local median, or below 60% if you are at risk of domestic violence. Other rules apply.",
+      "description": "At risk of losing your home? Ask about help with rent, utilities, a mortgage or moving costs.",
       "needs": [
         "bills"
       ],
@@ -774,18 +810,19 @@
         }
       ],
       "keywords": "utility shutoff eviction foreclosure homeless",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Income must be below 50% of the local median, or below 60% if you are at risk of domestic violence. Other rules apply."
     },
     {
       "id": "heating-bills-heap",
-      "tab": "help",
+      "tab": "cheap",
       "name": "Heating bills (HEAP)",
       "category": "Housing & Utilities",
       "area": "Statewide",
       "cities": [
         "state"
       ],
-      "description": "Renters and homeowners can apply each year, even when heat is included in rent. The income limit is 60% of the state median. Ask your local agency what income counts and which other rules apply.",
+      "description": "Ask your local agency what income counts and which other rules apply.",
       "needs": [
         "bills"
       ],
@@ -803,18 +840,19 @@
         }
       ],
       "keywords": "winter fuel energy gas electric utilities",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Renters and homeowners can apply each year, even when heat is included in rent. The income limit is 60% of the state median."
     },
     {
       "id": "office-of-housing-stability",
-      "tab": "help",
+      "tab": "cheap",
       "name": "Office of Housing Stability",
       "category": "Housing & Utilities",
       "area": "Boston",
       "cities": [
         "boston"
       ],
-      "description": "Boston tenants facing eviction or displacement because of a fire, natural disaster or condemnation can call for help. Check where to go before visiting.",
+      "description": "Check where to go before visiting.",
       "needs": [
         "bills"
       ],
@@ -833,11 +871,12 @@
         }
       ],
       "keywords": "landlord emergency housing crisis rent",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Boston tenants facing eviction or displacement because of a fire, natural disaster or condemnation can call for help."
     },
     {
       "id": "central-massachusetts-housing-alliance",
-      "tab": "help",
+      "tab": "cheap",
       "name": "Central Massachusetts Housing Alliance",
       "category": "Housing & Utilities",
       "area": "Worcester",
@@ -871,7 +910,7 @@
     },
     {
       "id": "way-finders-housing-center",
-      "tab": "help",
+      "tab": "cheap",
       "name": "Way Finders Housing Center",
       "category": "Housing & Utilities",
       "area": "Springfield",
@@ -915,14 +954,14 @@
     },
     {
       "id": "greater-boston-legal-services",
-      "tab": "help",
+      "tab": "dir",
       "name": "Greater Boston Legal Services",
       "category": "Legal Help",
       "area": "Boston",
       "cities": [
         "boston"
       ],
-      "description": "For people with low incomes in Boston and nearby communities. Exceptions may apply. For housing cases other than shelter, use the housing line. Ask for an interpreter if needed.",
+      "description": "For housing cases other than shelter, use the housing line. Ask for an interpreter if needed.",
       "hours": "General intake by phone Mon–Fri, 9:30 am–12:30 pm. Walk in Mon or Thu, 1:30–4 pm. Housing line Mon–Fri, 9 am–5 pm.",
       "address": "197 Friend Street, Boston, MA 02114",
       "phones": [
@@ -948,11 +987,12 @@
         }
       ],
       "keywords": "lawyer benefits eviction tenants interpreter",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "For people with low incomes in Boston and nearby communities. Exceptions may apply."
     },
     {
       "id": "community-legal-aid",
-      "tab": "help",
+      "tab": "dir",
       "name": "Community Legal Aid",
       "category": "Legal Help",
       "area": "Central and western Massachusetts",
@@ -960,7 +1000,7 @@
         "worcester",
         "springfield"
       ],
-      "description": "Call about civil legal problems. Income and cash limits generally apply. Exceptions include some cases for people 60 or older, crime victims and tenants facing illegal discrimination. Have hearing dates and deadlines ready. Interpreters are free.",
+      "description": "Call about civil legal problems. Have hearing dates and deadlines ready. Interpreters are free.",
       "hours": "Phone intake Mon, Tue, Thu and Fri, 9:30 am–12:15 pm. Wed, 1:30–4:15 pm.",
       "address": "370 Main Street, Suite 300, Worcester, MA 01608 · One Monarch Place, Suite 400, Springfield, MA 01144",
       "phones": [
@@ -990,11 +1030,12 @@
         }
       ],
       "keywords": "housing civil lawyer legal aid low income",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Income and cash limits generally apply. Exceptions include some cases for people 60 or older, crime victims and tenants facing illegal discrimination."
     },
     {
       "id": "masshealth-coverage",
-      "tab": "help",
+      "tab": "dir",
       "name": "MassHealth coverage",
       "category": "Health & Older Adults",
       "area": "Statewide",
@@ -1033,14 +1074,14 @@
     },
     {
       "id": "health-care-for-the-homeless",
-      "tab": "help",
+      "tab": "dir",
       "name": "Health Care for the Homeless",
       "category": "Health & Older Adults",
       "area": "Boston",
       "cities": [
         "boston"
       ],
-      "description": "The city lists medical services at Jean Yawkey Place for people experiencing homelessness. Call to check whether you need an appointment and when to arrive.",
+      "description": "Call to check whether you need an appointment and when to arrive.",
       "needs": [
         "health"
       ],
@@ -1059,11 +1100,12 @@
         }
       ],
       "keywords": "healthcare clinic doctor",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "The city lists medical services at Jean Yawkey Place for people experiencing homelessness."
     },
     {
       "id": "age-strong-commission",
-      "tab": "help",
+      "tab": "dir",
       "name": "Age Strong Commission",
       "category": "Health & Older Adults",
       "area": "Boston",
@@ -1093,14 +1135,14 @@
     },
     {
       "id": "va-help-finding-shelter",
-      "tab": "help",
+      "tab": "dir",
       "name": "VA help finding shelter",
       "category": "Veterans & Families",
       "area": "Statewide",
       "cities": [
         "state"
       ],
-      "description": "Veterans who are homeless or about to lose housing can call the National Call Center for Homeless Veterans. It connects you to the nearest VA. Calls are free and confidential.",
+      "description": "It connects you to the nearest VA. Calls are free and confidential.",
       "needs": [
         "sleep"
       ],
@@ -1118,18 +1160,22 @@
         }
       ],
       "keywords": "military rent homelessness overnight",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Veterans who are homeless or about to lose housing can call the National Call Center for Homeless Veterans.",
+      "hours_schedule": {
+        "always": true
+      }
     },
     {
       "id": "veterans-service-officers",
-      "tab": "help",
+      "tab": "dir",
       "name": "Veterans’ Service Officers",
       "category": "Veterans & Families",
       "area": "Statewide",
       "cities": [
         "state"
       ],
-      "description": "Search by city, town or ZIP code. A local officer helps eligible veterans and dependents apply for state benefits, including Chapter 115 financial assistance. For state questions, call the Executive Office of Veterans Services.",
+      "description": "Search by city, town or ZIP code. For state questions, call the Executive Office of Veterans Services.",
       "hours": "State phone line Mon–Fri, 9 am–5 pm. Local hours vary.",
       "phones": [
         {
@@ -1148,11 +1194,12 @@
         }
       ],
       "keywords": "military service family financial aid VSO",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "A local officer helps eligible veterans and dependents apply for state benefits, including Chapter 115 financial assistance."
     },
     {
       "id": "boston-veterans-services",
-      "tab": "help",
+      "tab": "dir",
       "name": "Boston Veterans Services",
       "category": "Veterans & Families",
       "area": "Boston",
@@ -1179,14 +1226,14 @@
     },
     {
       "id": "veterans-inc",
-      "tab": "help",
+      "tab": "dir",
       "name": "Veterans Inc.",
       "category": "Veterans & Families",
       "area": "Worcester",
       "cities": [
         "worcester"
       ],
-      "description": "Veterans and their families can call about emergency, transitional or longer-term housing. Ask about eligibility and placement before traveling.",
+      "description": "Ask about eligibility and placement before traveling.",
       "needs": [
         "sleep"
       ],
@@ -1209,11 +1256,15 @@
         }
       ],
       "keywords": "military family homeless shelter",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Veterans and their families can call about emergency, transitional or longer-term housing.",
+      "hours_schedule": {
+        "always": true
+      }
     },
     {
       "id": "find-a-masshire-career-center",
-      "tab": "help",
+      "tab": "dir",
       "name": "Find a MassHire Career Center",
       "category": "Jobs, Computers & Travel",
       "area": "Statewide",
@@ -1246,7 +1297,7 @@
     },
     {
       "id": "masshire-downtown-boston",
-      "tab": "help",
+      "tab": "dir",
       "name": "MassHire Downtown Boston",
       "category": "Jobs, Computers & Travel",
       "area": "Boston",
@@ -1276,7 +1327,7 @@
     },
     {
       "id": "masshire-worcester",
-      "tab": "help",
+      "tab": "dir",
       "name": "MassHire Worcester",
       "category": "Jobs, Computers & Travel",
       "area": "Worcester",
@@ -1306,7 +1357,7 @@
     },
     {
       "id": "masshire-springfield",
-      "tab": "help",
+      "tab": "dir",
       "name": "MassHire Springfield",
       "category": "Jobs, Computers & Travel",
       "area": "Springfield",
@@ -1336,7 +1387,7 @@
     },
     {
       "id": "boston-public-library",
-      "tab": "help",
+      "tab": "dir",
       "name": "Boston Public Library",
       "category": "Jobs, Computers & Travel",
       "area": "Boston",
@@ -1370,14 +1421,14 @@
     },
     {
       "id": "reduced-mbta-fares",
-      "tab": "help",
+      "tab": "dir",
       "name": "Reduced MBTA fares",
       "category": "Jobs, Computers & Travel",
       "area": "Statewide",
       "cities": [
         "state"
       ],
-      "description": "Massachusetts residents ages 18–64 with a government-issued ID and an approved benefit such as SNAP may qualify. For in-person applications, bring photo ID and proof of enrollment. Check the list of accepted documents first.",
+      "description": "For in-person applications, bring photo ID and proof of enrollment. Check the list of accepted documents first.",
       "needs": [
         "job"
       ],
@@ -1401,7 +1452,8 @@
         }
       ],
       "keywords": "bus subway train ferry public transportation transit CharlieCard discount",
-      "verified": "2026-12-31"
+      "verified": "2026-12-31",
+      "eligibility": "Massachusetts residents ages 18–64 with a government-issued ID and an approved benefit such as SNAP may qualify."
     },
     {
       "id": "lowell-family-shelter-applications",
@@ -1412,7 +1464,7 @@
       "cities": [
         "lowell"
       ],
-      "description": "For Massachusetts residents who are pregnant or have a child under 21. Income and housing crisis rules apply. Bring proof of identity and family relationships.",
+      "description": "Bring proof of identity and family relationships.",
       "needs": [
         "sleep"
       ],
@@ -1431,7 +1483,8 @@
         }
       ],
       "keywords": "EA children emergency homeless pregnancy families",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "For Massachusetts residents who are pregnant or have a child under 21. Income and housing crisis rules apply."
     },
     {
       "id": "lowell-transitional-living-center",
@@ -1442,7 +1495,7 @@
       "cities": [
         "lowell"
       ],
-      "description": "Shelter for individuals. The two state entries for this address disagree on wheelchair access.",
+      "description": "The two state entries for this address disagree on wheelchair access.",
       "needs": [
         "sleep"
       ],
@@ -1461,7 +1514,8 @@
         }
       ],
       "keywords": "SMOC single adult emergency homeless bed",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "Shelter for individuals."
     },
     {
       "id": "lawrence-family-shelter-applications",
@@ -1472,7 +1526,7 @@
       "cities": [
         "lawrence"
       ],
-      "description": "For Massachusetts residents who are pregnant or have a child under 21. Income and housing crisis rules apply. Bring proof of identity and family relationships.",
+      "description": "Bring proof of identity and family relationships.",
       "needs": [
         "sleep"
       ],
@@ -1491,7 +1545,8 @@
         }
       ],
       "keywords": "EA children emergency homeless pregnancy families",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "For Massachusetts residents who are pregnant or have a child under 21. Income and housing crisis rules apply."
     },
     {
       "id": "daybreak-shelter",
@@ -1502,7 +1557,7 @@
       "cities": [
         "lawrence"
       ],
-      "description": "Emergency shelter for men and women. The state lists wheelchair access.",
+      "description": "The state lists wheelchair access.",
       "needs": [
         "sleep"
       ],
@@ -1525,11 +1580,12 @@
         }
       ],
       "keywords": "single adult homeless individual accessible",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "Emergency shelter for men and women."
     },
     {
       "id": "catholic-charities-food-pantry",
-      "tab": "help",
+      "tab": "free",
       "name": "Catholic Charities food pantry",
       "category": "Food & Day Services",
       "area": "Lowell",
@@ -1559,7 +1615,7 @@
     },
     {
       "id": "merrimack-valley-food-bank-mobile-pantry",
-      "tab": "help",
+      "tab": "free",
       "name": "Merrimack Valley Food Bank mobile pantry",
       "category": "Food & Day Services",
       "area": "Lowell",
@@ -1588,14 +1644,14 @@
     },
     {
       "id": "lowell-senior-center-meals",
-      "tab": "help",
+      "tab": "free",
       "name": "Lowell Senior Center meals",
       "category": "Food & Day Services",
       "area": "Lowell",
       "cities": [
         "lowell"
       ],
-      "description": "For ages 60 and up. Donations are optional ($1 breakfast, $2 lunch). Lowell residents 60 and up can call ahead about a free ride. Rides vary by day.",
+      "description": "Donations are optional ($1 breakfast, $2 lunch). Lowell residents 60 and up can call ahead about a free ride. Rides vary by day.",
       "needs": [
         "food"
       ],
@@ -1622,18 +1678,19 @@
         }
       ],
       "keywords": "seniors transportation older adults",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "For ages 60 and up."
     },
     {
       "id": "lowell-wic-clinic",
-      "tab": "help",
+      "tab": "free",
       "name": "Lowell WIC clinic",
       "category": "Food & Day Services",
       "area": "Lowell",
       "cities": [
         "lowell"
       ],
-      "description": "Free food for eligible pregnant, new or breastfeeding mothers and children under 5. WIC checks income and nutrition needs. Call for an appointment.",
+      "description": "Call for an appointment.",
       "needs": [
         "food"
       ],
@@ -1660,18 +1717,19 @@
         }
       ],
       "keywords": "baby babies infants families pregnancy",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "Free food for eligible pregnant, new or breastfeeding mothers and children under 5. WIC checks income and nutrition needs."
     },
     {
       "id": "cor-unum-meal-center",
-      "tab": "help",
+      "tab": "free",
       "name": "Cor Unum Meal Center",
       "category": "Food & Day Services",
       "area": "Lawrence",
       "cities": [
         "lawrence"
       ],
-      "description": "Free meals for anyone in need. Meals are served on Salem Street.",
+      "description": "Meals are served on Salem Street.",
       "needs": [
         "food"
       ],
@@ -1694,18 +1752,19 @@
         }
       ],
       "keywords": "supper hunger hot meal",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "Free meals for anyone in need."
     },
     {
       "id": "lawrence-wic-clinic",
-      "tab": "help",
+      "tab": "free",
       "name": "Lawrence WIC clinic",
       "category": "Food & Day Services",
       "area": "Lawrence",
       "cities": [
         "lawrence"
       ],
-      "description": "Free food for eligible pregnant, new or breastfeeding mothers and children under 5. WIC checks income and nutrition needs. Call for an appointment.",
+      "description": "Call for an appointment.",
       "needs": [
         "food"
       ],
@@ -1732,11 +1791,12 @@
         }
       ],
       "keywords": "baby babies infants families pregnancy",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "Free food for eligible pregnant, new or breastfeeding mothers and children under 5. WIC checks income and nutrition needs."
     },
     {
       "id": "community-teamwork-rental-assistance",
-      "tab": "help",
+      "tab": "cheap",
       "name": "Community Teamwork rental assistance",
       "category": "Housing & Utilities",
       "area": "Lowell and Lawrence",
@@ -1744,7 +1804,7 @@
         "lowell",
         "lawrence"
       ],
-      "description": "If you face eviction, foreclosure or a utility shutoff, ask about emergency help through RAFT. Income limits depend on your town and household size.",
+      "description": "If you face eviction, foreclosure or a utility shutoff, ask about emergency help through RAFT.",
       "needs": [
         "bills"
       ],
@@ -1766,18 +1826,19 @@
         }
       ],
       "keywords": "rent tenants bills homeless utilities mortgage",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "Income limits depend on your town and household size."
     },
     {
       "id": "greater-lawrence-community-action-council-housing-help",
-      "tab": "help",
+      "tab": "cheap",
       "name": "Greater Lawrence Community Action Council housing help",
       "category": "Housing & Utilities",
       "area": "Lawrence",
       "cities": [
         "lawrence"
       ],
-      "description": "For people at risk of homelessness or homeless for a long time. Ask about rent assistance or help for families of Lawrence public school students.",
+      "description": "Ask about rent assistance or help for families of Lawrence public school students.",
       "needs": [
         "bills"
       ],
@@ -1796,18 +1857,19 @@
         }
       ],
       "keywords": "eviction homeless utilities RAFT GLCAC rent",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "For people at risk of homelessness or homeless for a long time."
     },
     {
       "id": "greater-lawrence-heating-assistance",
-      "tab": "help",
+      "tab": "cheap",
       "name": "Greater Lawrence heating assistance",
       "category": "Housing & Utilities",
       "area": "Lawrence",
       "cities": [
         "lawrence"
       ],
-      "description": "HEAP may pay part of your winter heating bill even if heat is in your rent. Income limits apply. New applicants need a phone or in-person interview.",
+      "description": "HEAP may pay part of your winter heating bill even if heat is in your rent. New applicants need a phone or in-person interview.",
       "needs": [
         "bills"
       ],
@@ -1832,11 +1894,12 @@
         }
       ],
       "keywords": "fuel energy gas electric utility bills LIHEAP GLCAC",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "Income limits apply."
     },
     {
       "id": "northeast-legal-aid",
-      "tab": "help",
+      "tab": "dir",
       "name": "Northeast Legal Aid",
       "category": "Legal Help",
       "area": "Lowell and Lawrence",
@@ -1844,7 +1907,7 @@
         "lowell",
         "lawrence"
       ],
-      "description": "Free civil legal help. Income and asset limits generally apply. Exceptions include people 60 or older and some crime victims. Interpreters are free.",
+      "description": "Free civil legal help. Interpreters are free.",
       "hours": "Phone Mon–Fri, 9 am–1 pm. Walk in Mon–Thu, 9 am–1 pm or 2–4 pm. Call about holiday changes.",
       "address": "35 John Street, Suite 302, Lowell, MA 01852 · 50 Island Street, Suite 203A, Lawrence, MA 01840",
       "phones": [
@@ -1864,11 +1927,12 @@
         }
       ],
       "keywords": "lawyer housing eviction benefits low income interpreter Spanish Khmer",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "Income and asset limits generally apply. Exceptions include people 60 or older and some crime victims."
     },
     {
       "id": "lowell-senior-center-equipment-loans",
-      "tab": "help",
+      "tab": "dir",
       "name": "Lowell Senior Center equipment loans",
       "category": "Health & Older Adults",
       "area": "Lowell",
@@ -1912,7 +1976,7 @@
     },
     {
       "id": "health-insurance-navigator",
-      "tab": "help",
+      "tab": "dir",
       "name": "Health insurance navigator",
       "category": "Health & Older Adults",
       "area": "Lawrence",
@@ -1942,7 +2006,7 @@
     },
     {
       "id": "lawrence-senior-center",
-      "tab": "help",
+      "tab": "dir",
       "name": "Lawrence Senior Center",
       "category": "Health & Older Adults",
       "area": "Lawrence",
@@ -1972,14 +2036,14 @@
     },
     {
       "id": "lowell-veterans-services",
-      "tab": "help",
+      "tab": "dir",
       "name": "Lowell Veterans Services",
       "category": "Veterans & Families",
       "area": "Lowell",
       "cities": [
         "lowell"
       ],
-      "description": "Help applying for veterans’ benefits. Veterans and dependents with limited means can ask about financial and medical aid. Survivors can ask about federal benefits.",
+      "description": "Help applying for veterans’ benefits. Survivors can ask about federal benefits.",
       "hours": "Mon–Fri, 7 am–3 pm.",
       "address": "276 Broadway Street, 2nd floor, Lowell, MA 01852",
       "phones": [
@@ -1995,11 +2059,12 @@
         }
       ],
       "keywords": "military family VSO",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "Veterans and dependents with limited means can ask about financial and medical aid."
     },
     {
       "id": "lawrence-veterans-services",
-      "tab": "help",
+      "tab": "dir",
       "name": "Lawrence Veterans Services",
       "category": "Veterans & Families",
       "area": "Lawrence",
@@ -2026,14 +2091,14 @@
     },
     {
       "id": "masshire-lowell-career-center",
-      "tab": "help",
+      "tab": "dir",
       "name": "MassHire Lowell Career Center",
       "category": "Jobs, Computers & Travel",
       "area": "Lowell",
       "cities": [
         "lowell"
       ],
-      "description": "Free job search resources and training for area job seekers. The free resource room has Wi-Fi, computers, printers, scanners and phones. Wheelchair accessible.",
+      "description": "The free resource room has Wi-Fi, computers, printers, scanners and phones. Wheelchair accessible.",
       "needs": [
         "job"
       ],
@@ -2056,18 +2121,19 @@
         }
       ],
       "keywords": "employment internet printer work",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "Free job search resources and training for area job seekers."
     },
     {
       "id": "masshire-lowell-young-adult-career-center",
-      "tab": "help",
+      "tab": "dir",
       "name": "MassHire Lowell Young Adult Career Center",
       "category": "Jobs, Computers & Travel",
       "area": "Lowell",
       "cities": [
         "lowell"
       ],
-      "description": "Ages 14–24 in Greater Lowell. Call to sign up for the required seminar. Get help with résumés, job searches and referrals. Wheelchair accessible.",
+      "description": "Call to sign up for the required seminar. Get help with résumés, job searches and referrals. Wheelchair accessible.",
       "needs": [
         "job"
       ],
@@ -2094,18 +2160,19 @@
         }
       ],
       "keywords": "youth work training employment resume teens",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "Ages 14–24 in Greater Lowell."
     },
     {
       "id": "masshire-merrimack-valley-career-center",
-      "tab": "help",
+      "tab": "dir",
       "name": "MassHire Merrimack Valley Career Center",
       "category": "Jobs, Computers & Travel",
       "area": "Lawrence",
       "cities": [
         "lawrence"
       ],
-      "description": "Free job search resources and training for Merrimack Valley job seekers. Wheelchair accessible. Parking on site.",
+      "description": "Wheelchair accessible. Parking on site.",
       "needs": [
         "job"
       ],
@@ -2128,7 +2195,32 @@
         }
       ],
       "keywords": "employment work",
-      "verified": "2027-01-01"
+      "verified": "2027-01-01",
+      "eligibility": "Free job search resources and training for Merrimack Valley job seekers."
     }
-  ]
+  ],
+  "tabs": {
+    "help": {
+      "label": "🛏️ Shelter & Safety",
+      "heading": "Shelter & Safety",
+      "note": "shelter, outreach & safety"
+    },
+    "free": {
+      "label": "🍲 Food",
+      "heading": "Food & Day Services",
+      "note": "meals, pantries & food benefits"
+    },
+    "cheap": {
+      "label": "🏠 Housing & Bills",
+      "heading": "Housing & Bills",
+      "note": "rent, utilities & housing help"
+    },
+    "dir": {
+      "label": "📍 Health, Legal & More",
+      "heading": "Health, Legal, Veterans, Jobs & More",
+      "note": "health, legal aid, veterans & jobs",
+      "style": "cards"
+    }
+  },
+  "searchAllTabs": true
 }

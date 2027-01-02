@@ -21,6 +21,7 @@
 <script type="application/ld+json">{{LDJSON}}</script>
 <link rel="stylesheet" href="/{{SLUG}}/assets/{{CSS}}">
 <script src="/{{SLUG}}/assets/{{THEME}}"></script>
+<noscript><style>#list section[hidden]{display:block}</style></noscript>
 </head>
 <body id="top">
 <div class="bg" aria-hidden="true"></div>
@@ -57,9 +58,9 @@
 <div class="tools"><div class="count" id="count" aria-live="polite"></div>
 <div class="tbtns" id="helptools">{{OPEN_NOW}}<button class="tbtn" id="printbtn" type="button">🖨️ Print a list</button></div></div>
 <div id="list">
-<section id="sec-help" aria-labelledby="h-help"><h2 class="lh" id="h-help">Get Help Now</h2>
-{{NOTES}}
 <div class="needbar" id="needbar" hidden><span id="needtxt"></span><button class="tbtn" id="needclear" type="button">✕ Show everything</button></div>
+<section id="sec-help" aria-labelledby="h-help"><h2 class="lh" id="h-help">{{HELP_HEADING}}</h2>
+{{NOTES}}
 {{HELP_ITEMS}}
 </section>
 {{OTHER_SECTIONS}}

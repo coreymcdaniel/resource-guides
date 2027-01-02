@@ -9,7 +9,7 @@ Please keep this project about help and local services for people in need. Finan
 - Guides for the 43 states that are not covered yet, until all 50 states are included. Covered today: Arizona, California, Nevada, Colorado, New York, New Mexico and Massachusetts.
 - More cities within each state, organized clearly by state and city.
 - Ideas for other resources and services that would help people in each city, such as veterans assistance.
-- Following the design of the existing guides. New guides are built with the shared template, described in [template/README.md](template/README.md).
+- Following the design of the existing guides. New guides must be built with the shared template, described in [template/README.md](template/README.md). Please do not hand-build a page with a different design.
 - Corrections to outdated phone numbers, addresses, hours, eligibility or links.
 
 ## Ways to contribute
@@ -26,6 +26,16 @@ Please keep this project about help and local services for people in need. Finan
 6. Open a pull request that explains what changed and lists your sources. You do not need to rebuild `docs/` in your pull request. I rebuild it after merging.
 
 A merged pull request updates this repository and the GitHub Pages copies. Publishing the change on coreymcdaniel.com is a separate step that I do from the coreymcdaniel.com source, as described in the [README](README.md#how-changes-reach-coreymcdanielcom).
+
+## Design and the shared template
+
+Please look at the existing guides before you start, such as the [Arizona guide](https://coreymcdaniel.com/az-resource-guide/) and the [Colorado guide](https://coreymcdaniel.com/colorado-resources-guide/). The visual design is just as important as the information. Many people come to these pages when they are stressed or need help right away, and some may not know where to click or what to do next.
+
+New guides must use the shared template. Please do not hand-build a page or use a different design. You fill in one data file for the state, and the build creates the page in the same design as the existing guides, with the glass style, the light and dark mode button, the magnifying glass text size button, the "What do you need right now?" buttons, tabs, search, category filters, a city filter for guides with several cities, and expandable cards with Call, Get directions and Official website buttons.
+
+The [template instructions](template/README.md) list the page structure in order, the icon list, the required fields, how to organize tabs and categories, and a filled-in example. The build checks the data and stops with a clear message if something is missing, such as a source, a check date or an icon for a category.
+
+If you have an idea for a different or better design, please share it in an issue so we can discuss it before making changes to a guide.
 
 ## Please document everything well
 

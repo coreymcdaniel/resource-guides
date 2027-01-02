@@ -45,7 +45,17 @@ const CATEGORY_ICONS = {
   "Benefits & Bills": "📝", "Safety & Abuse": "🛡️", "Day Centers & Showers": "🚿", "Showers, Laundry & Clothing": "🚿",
   "Warm Up & Cool Off": "🌡️", "Pets": "🐾", "Families & Babies": "🍼",
 };
+const TAB_IDS = ["help", "free", "cheap", "dir"];
 const MARKER = "<!-- Built by scripts/build-guides.mjs from data/";
+// Tabs for one guide. A guide can rename the four tabs, for example to group
+// listings by type of help when it has no Free or Low-Cost listings.
+function tabsFor(data) {
+  const tabs = {};
+  for (const t of TAB_IDS) tabs[t] = { ...TABS[t] };
+  for (const [t, v] of Object.entries(data.tabs || {})) if (tabs[t] && v && typeof v === "object") tabs[t] = { ...tabs[t], ...v };
+  return tabs;
+}
+const emojiStart = (s) => /^[^\p{L}\p{N}\s"'(\[]/u.test(String(s).trim());
 
 const errors = [];
 const warnings = [];
@@ -196,6 +206,37 @@ function validate(file, data) {
     }
   });
   if (data.menu !== undefined && (!Array.isArray(data.menu) || data.menu.some((m) => !isText(m.state) || !isText(m.slug) || !isText(m.area)))) err(file, "menu", "must be a list of {state, slug, area}");
+  if (data.tabs !== undefined) {
+    if (!data.tabs || typeof data.tabs !== "object" || Array.isArray(data.tabs)) err(file, "tabs", "must be an object such as {\"help\": {\"label\": \"🛏️ Shelter & Safety\", \"heading\": \"Shelter & Safety\"}}");
+    else for (const [t, v] of Object.entries(data.tabs)) {
+      if (!TAB_IDS.includes(t)) err(file, "tabs", '"' + t + '" is not a tab. Use help, free, cheap or dir');
+      else if (!v || typeof v !== "object") err(file, "tabs." + t, "must be an object with label, heading and note");
+      else {
+        for (const k of Object.keys(v)) if (!["label", "heading", "note", "style"].includes(k)) err(file, "tabs." + t, 'unknown field "' + k + '". Use label, heading, note or style');
+        if (v.label !== undefined && (!isText(v.label) || !emojiStart(v.label))) err(file, "tabs." + t, '"label" must start with an icon, for example "🛏️ Shelter & Safety"');
+        if (v.heading !== undefined && !isText(v.heading)) err(file, "tabs." + t, '"heading" must be text');
+        if (v.style !== undefined && !["cards", "directory"].includes(v.style)) err(file, "tabs." + t, '"style" must be "cards" or "directory"');
+      }
+    }
+  }
+  if (data.searchAllTabs !== undefined && typeof data.searchAllTabs !== "boolean") err(file, "searchAllTabs", "must be true or false");
+  // Every category needs an icon, so every card and category button shows one.
+  const tabs = tabsFor(data);
+  const used = TAB_IDS.filter((t) => data.listings.some((l) => (l.tab || "help") === t));
+  if (used.length === 1 && data.listings.length >= 12 && data.tabs === undefined) {
+    warnings.push(file + ": all " + data.listings.length + ' listings are in one tab, so the page shows a single tab. Group them into two to four tabs with "tabs" and the listing "tab" field, as described in template/README.md');
+  }
+  data.listings.forEach((l, i) => {
+    const where = l._row ? "CSV row " + l._row : "listings[" + i + "]" + (isText(l.name) ? " (" + l.name + ")" : "");
+    if (isText(l.category) && !CATEGORY_ICONS[l.category] && !l.icon) err(file, where, 'category "' + l.category + '" has no icon. Use one of these categories: ' + Object.keys(CATEGORY_ICONS).join(", ") + '. Or set "icon" to one emoji for this listing');
+    if (l.icon !== undefined && (!isText(l.icon) || !emojiStart(l.icon) || l.icon.length > 4)) err(file, where, '"icon" must be one emoji');
+    if (!isText(l.verified)) err(file, where, '"verified" is required: the date this listing was checked, like 2026-12-31');
+    if (!Array.isArray(l.sources) || !l.sources.length) err(file, where, '"sources" is required: at least one official source link, {"label": "...", "url": "https://..."}');
+    if ((!Array.isArray(l.phones) || !l.phones.length) && !isText(l.address) && !isText(l.website) && !(l.sources || []).length) err(file, where, "needs a phone number, an address, a website or a source so people can reach it");
+    if (l.area !== undefined && !isText(l.area)) err(file, where, '"area" must be text');
+    if (Array.isArray(data.cities) && data.cities.length > 1 && !isText(l.area)) err(file, where, '"area" is required when the guide covers several cities, for example "Statewide" or "Lowell"');
+  });
+  void tabs;
 }
 
 // ---------- rendering ----------
@@ -226,7 +267,20 @@ function urgentHtml(list) {
   }).join(" ");
 }
 
-function cardHtml(l) {
+// Directions buttons. Two addresses written as "A · B" get one button each,
+// named by the city in the address when it can be read.
+function directionsOf(l) {
+  if (l.directions) return [{ query: l.directions, label: "Get directions" }];
+  if (!l.address) return [];
+  const parts = l.address.split("·").map((s) => s.trim()).filter(Boolean);
+  if (parts.length < 2) return [{ query: l.name + ", " + l.address, label: "Get directions" }];
+  return parts.map((a) => {
+    const m = a.match(/,\s*([^,]+?),\s*[A-Z]{2}\b/);
+    return { query: l.name + ", " + a, label: m ? "Directions to " + m[1].trim() : "Directions to " + a };
+  });
+}
+
+function cardHtml(l, tabs = TABS) {
   const tab = l.tab || "help";
   const id = tab + "-" + (l.id || slugify(l.name));
   const icon = l.icon || CATEGORY_ICONS[l.category] || "📍";
@@ -241,7 +295,7 @@ function cardHtml(l) {
   attrs.push('id="' + esc(id) + '"');
   const area = l.area ? '<span class="arealine">' + esc(l.area) + "</span>" : "";
   const brand = l.organization ? '<span class="brand">' + esc(l.organization) + "</span>" : "";
-  const status = tab === "help" ? '<span class="status" hidden></span>' : "";
+  const status = '<span class="status" hidden></span>';
   const out = [];
   out.push("<details " + attrs.join(" ") + ">");
   out.push('<summary><span class="bub" aria-hidden="true">' + icon + '</span><span class="st"><h3>' + esc(l.name) + "</h3>" + brand + area + '<span class="pill"><span aria-hidden="true">' + catIcon + "</span> " + esc(l.category) + "</span>" + status + '</span><span class="chev" aria-hidden="true">▾</span></summary>');
@@ -258,11 +312,12 @@ function cardHtml(l) {
   if (facts.length) body.push('<ul class="facts">' + facts.join("") + "</ul>");
   const actions = [];
   for (const p of l.phones || []) actions.push('<a class="btn primary" href="tel:' + esc(telOf(p)) + '">📞 Call ' + esc(p.number) + (p.label ? " (" + esc(p.label) + ")" : "") + "</a>");
-  const place = l.directions || (l.address && !l.address.includes("·") ? l.address : "");
-  if (place) actions.push('<a class="btn" href="' + esc(mapsUrl(place)) + '" rel="noopener" target="_blank">🧭 Get directions<span class="sr"> (opens Google Maps)</span></a>');
-  if (l.website) actions.push('<a class="btn" href="' + esc(l.website) + '" rel="noopener" target="_blank">🔗 ' + esc(hostOf(l.website)) + '<span class="sr"> (opens in a new tab)</span></a>');
+  for (const d of directionsOf(l)) actions.push('<a class="btn" href="' + esc(mapsUrl(d.query)) + '" rel="noopener" target="_blank">🧭 ' + esc(d.label) + '<span class="sr"> (opens Google Maps in a new tab)</span></a>');
+  const site = l.website || ((l.sources || [])[0] || {}).url;
+  if (site) actions.push('<a class="btn" href="' + esc(site) + '" rel="noopener" target="_blank">🔗 ' + (l.website ? esc(hostOf(site)) : "Official website") + '<span class="sr"> (opens in a new tab)</span></a>');
   if (actions.length) body.push('<div class="actions">' + actions.join("") + "</div>");
-  if (l.sources && l.sources.length) body.push('<p class="sources"><b>Sources:</b> ' + l.sources.map((s) => '<a href="' + esc(s.url) + '" rel="noopener" target="_blank">' + esc(s.label) + '<span class="sr"> (opens in a new tab)</span></a>').join(" · ") + "</p>");
+  const extraSources = l.website ? (l.sources || []) : (l.sources || []).slice(1);
+  if (extraSources.length) body.push('<p class="sources"><b>' + (extraSources.length === 1 ? "More information:" : "More information and sources:") + '</b> ' + extraSources.map((s) => '<a href="' + esc(s.url) + '" rel="noopener" target="_blank">' + esc(s.label) + '<span class="sr"> (opens in a new tab)</span></a>').join(" · ") + "</p>");
   if (l.keywords) body.push('<span class="sr">' + esc(l.keywords) + "</span>");
   body.push('<a class="reportlink" data-item="' + esc(l.name) + '" href="#report">⚠️ Report a problem with this listing</a>');
   out.push('<div class="body">' + body.join("\n") + "</div></details>");
@@ -323,7 +378,9 @@ function render(data, assets) {
   const slug = data.slug;
   const listings = data.listings;
   const byTab = (t) => listings.filter((l) => (l.tab || "help") === t);
-  const tabs = Object.keys(TABS).filter((t) => byTab(t).length);
+  const T = tabsFor(data);
+  const tabs = TAB_IDS.filter((t) => byTab(t).length);
+  const dirStyle = !(((data.tabs || {}).dir || {}).style === "cards");
   const canonical = "https://coreymcdaniel.com/" + slug + "/";
   const guideName = data.guideName;
   const checked = longDate(data.checked);
@@ -331,31 +388,32 @@ function render(data, assets) {
   const menu = data.menu || [];
   const stateLinks = menu.map((m) => "<a" + (m.slug === slug ? ' aria-current="page"' : "") + ' href="/' + esc(m.slug) + '/"><b>' + esc(m.state) + "</b><small>" + esc(m.area) + "</small></a>").join("");
 
-  const usedNeeds = new Set(byTab("help").flatMap((l) => l.needs || []));
+  const needTabs = data.searchAllTabs ? TAB_IDS : ["help"];
+  const usedNeeds = new Set(listings.filter((l) => needTabs.includes(l.tab || "help")).flatMap((l) => l.needs || []));
   const needs = NEEDS.filter(([k]) => usedNeeds.has(k)).map(([k, icon, label]) => '<button class="need" type="button" data-need="' + k + '" aria-pressed="false"><span class="nicon" aria-hidden="true">' + icon + "</span>" + esc(label) + "</button>").join("");
 
   const tabsHtml = tabs.map((t, i) => {
     const n = byTab(t).length;
     const small = (data.tabNotes && data.tabNotes[t]) || n + " " + (n === 1 ? "listing" : "listings");
-    return '<button role="tab" id="tab-' + t + '" data-tab="' + t + '" aria-controls="list" aria-selected="' + (i === 0 ? "true" : "false") + '">' + TABS[t].label + "<small>" + esc(small) + "</small></button>";
+    return '<button role="tab" id="tab-' + t + '" data-tab="' + t + '" aria-controls="list" aria-selected="' + (i === 0 ? "true" : "false") + '">' + esc(T[t].label) + "<small>" + esc(small) + "</small></button>";
   }).join("\n");
 
   const cities = data.cities || [];
-  const city = cities.length > 1 ? '<div class="citypick"><label for="city">City</label><select id="city"><option value="">All cities (statewide listings are always shown)</option>' + cities.map((c) => '<option value="' + esc(c.id) + '">' + esc(c.name) + "</option>").join("") + '<option value="state">Statewide only</option></select></div>' : "";
+  const city = cities.length > 1 ? '<div class="citypick"><label for="city">City</label><select id="city"><option value="">All cities</option>' + cities.map((c) => '<option value="' + esc(c.id) + '">' + esc(c.name) + "</option>").join("") + '<option value="state">Statewide only</option></select></div>' : "";
 
-  const anyHours = byTab("help").some((l) => l.hours_schedule);
+  const anyHours = listings.some((l) => l.hours_schedule);
   const notes = [];
   if (data.listNote) notes.push('<p class="note">' + esc(data.listNote) + "</p>");
   if (anyHours) notes.push('<p class="note">Green and gray labels show whether a place is open right now when we have confirmed hours. Hours can change, so call before you go.</p>');
 
   const others = tabs.filter((t) => t !== "help").map((t) => {
-    const items = byTab(t).map((l) => (t === "dir" ? dirHtml(l) : cardHtml(l))).join("\n");
-    const note = t === "dir" ? '<p class="note">' + esc(data.directoryNote || "Use Search or Categories to narrow the list.") + "</p>" : "";
-    const more = t === "dir" ? '<div class="moreline"><button class="tbtn" id="morebtn" type="button" hidden>Show more places</button></div>' : "";
-    return '<section id="sec-' + t + '" aria-labelledby="h-' + t + '" hidden><h2 class="lh" id="h-' + t + '">' + esc(TABS[t].heading) + "</h2>\n" + note + "\n" + items + "\n" + more + "</section>";
+    const items = byTab(t).map((l) => (t === "dir" && dirStyle ? dirHtml(l) : cardHtml(l, T))).join("\n");
+    const note = t === "dir" && dirStyle ? '<p class="note">' + esc(data.directoryNote || "Use Search or Categories to narrow the list.") + "</p>" : "";
+    const more = t === "dir" && dirStyle ? '<div class="moreline"><button class="tbtn" id="morebtn" type="button" hidden>Show more places</button></div>' : "";
+    return '<section id="sec-' + t + '" aria-labelledby="h-' + t + '" hidden><h2 class="lh" id="h-' + t + '">' + esc(T[t].heading) + "</h2>\n" + note + "\n" + items + "\n" + more + "</section>";
   }).join("\n");
   // The script expects the "show more" button to exist.
-  const moreFallback = tabs.includes("dir") ? "" : '<button id="morebtn" type="button" hidden></button>';
+  const moreFallback = tabs.includes("dir") && dirStyle ? "" : '<button id="morebtn" type="button" hidden></button>';
 
   const report = reportHtml(data, listings);
   const about = (data.about || []).map((p) => "<p>" + esc(p) + "</p>").join("\n");
@@ -367,9 +425,10 @@ function render(data, assets) {
 
   const printCols = [];
   const cats = [];
-  for (const l of byTab("help")) if (!cats.includes(l.category)) cats.push(l.category);
+  const printable = data.searchAllTabs ? listings : byTab("help");
+  for (const l of printable) if (!cats.includes(l.category)) cats.push(l.category);
   for (const c of cats) {
-    const items = byTab("help").filter((l) => l.category === c).map((l) => {
+    const items = printable.filter((l) => l.category === c).map((l) => {
       const bits = ["<b>" + esc(l.name) + "</b>"];
       if (l.area) bits.push('<span class="po">' + esc(l.area) + "</span>");
       if (l.address) bits.push(esc(l.address));
@@ -401,6 +460,8 @@ function render(data, assets) {
   };
 
   const config = { guide: guideName, tz: data.timezone, heat: data.heatSeason || [6, 8] };
+  if (data.searchAllTabs) config.allTabs = true;
+  if (tabs.includes("dir") && !dirStyle) config.dirCards = true;
   const values = {
     TITLE: esc(data.title || guideName + " | Corey McDaniel"),
     DESCRIPTION: esc(data.description),
@@ -428,6 +489,7 @@ function render(data, assets) {
     EMPTY_CITY: cities.length > 1 ? ", or choose another city" : "",
     OPEN_NOW: anyHours ? '<button class="tbtn" id="opennow" type="button" aria-pressed="false">🟢 Open now only</button>' : '<button id="opennow" type="button" hidden aria-pressed="false"></button>',
     NOTES: notes.join("\n"),
+    HELP_HEADING: esc(T.help.heading),
     HELP_ITEMS: byTab("help").map((l) => cardHtml(l)).join("\n"),
     OTHER_SECTIONS: others + moreFallback,
     REPORT: report,

@@ -27,7 +27,7 @@ Anyone can help, and you do not need to be a developer.
 
 1. **More states.** Please help add the other 43 states until all 50 are covered.
 2. **More cities.** After the states, add city-level information so people can find help close to home.
-3. **Follow the existing design.** New guides use the shared template in [template/](template/README.md), so they look and work like the guides already published. Ideas that make the guides clearer and easier to use are still welcome in an issue.
+3. **Follow the existing design.** New guides must use the shared template in [template/](template/README.md), so they look and work like the guides already published. Please do not hand-build a page with a different design. Ideas that make the guides clearer and easier to use are still welcome in an issue.
 4. **Ideas.** What else would help people who need resources and services in their city, such as veterans assistance, food, housing, health care, jobs or legal help? Please share your thoughts in an issue so the information can be organized well by state and city.
 5. **Corrections.** If a phone number, address, hour or link is wrong or out of date, please tell us.
 
@@ -35,7 +35,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how to help, or reply in the [help wa
 
 ## Shared template for new guides
 
-New state guides are built from one data file per state with the shared template, so they use the same design as the existing guides. See [template/README.md](template/README.md) for how to add a state. Run `node scripts/build-guides.mjs` to check the data and write the guide folder, then `node scripts/build-pages.mjs` to update the GitHub Pages copy in `docs/`.
+New state guides must be built from one data file per state with the shared template, so they use the same design as the existing guides, including the glass style, icons, need buttons, tabs and cards. The template instructions give the page structure, icon list, required fields and a filled-in example. See [template/README.md](template/README.md) for how to add a state. Run `node scripts/build-guides.mjs` to check the data and write the guide folder, then `node scripts/build-pages.mjs` to update the GitHub Pages copy in `docs/`.
 
 ## What belongs here, and what belongs in Startup Funding
 

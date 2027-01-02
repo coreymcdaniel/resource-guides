@@ -7,6 +7,9 @@
 const CFG=JSON.parse(document.getElementById("guide-config").textContent);
 const CAT={"Food Pantries": "🥫", "Free Meals": "🍲", "Libraries (Warm & Cool Places)": "📚", "Senior Centers & Meals": "👵", "SNAP & Benefits Offices": "📝", "Day Centers & Showers": "🚿", "Youth Drop-In Centers": "🧑", "Health & Crisis": "🩺", "Jobs & Learning": "💼", "ID & Reentry Help": "🪪", "Legal Help": "⚖️", "Safety & Abuse": "🛡️", "Shelter & Outreach": "🛏️", "Pets": "🐾", "Families & Babies": "🍼", "New Jersey Food & Meals": "🗽", "Health & Food": "🩺", "Housing & Shelter": "🏠", "State & Other Assistance": "🏛️", "Free Classes & Certificates": "🎓", "Business, Funding & Credit": "📈", "Free Services & Apps": "🆓", "Low-Cost Deals": "💲", "Home Network Security": "🔒", "Local": "📍", "Learning": "🎓", "Entertainment": "🍿", "Assistance": "🤲", "Money": "💰", "Self-hosted": "🏠", "Business": "💼", "Food": "🍽️", "Community": "🏘️", "Productivity": "🗂️", "Design": "🎨", "Security": "🔒", "GitHub/Lists": "📜", "Web": "🌐", "AI": "🤖", "Automation": "⚙️", "Travel": "✈️", "Shopping": "🛒", "Bills": "🧾", "Health": "❤️", "Warm Up & Cool Off": "🌡️", "Benefits & Bills": "📝", "Showers, Laundry & Clothing": "🚿", "Jobs & Veterans": "💼", "Food & Day Services": "🍲", "Housing & Utilities": "🏠", "Health & Older Adults": "🩺", "Veterans & Families": "🎖️", "Jobs, Computers & Travel": "💼"}, NEEDL={"food": "Food today", "sleep": "A place to sleep", "temp": "Warm up or cool off", "clean": "Shower, laundry or clothes", "health": "See a doctor or dentist", "bills": "Help paying bills", "id": "Phone, ID or mail", "job": "Find a job", "safe": "I don't feel safe", "pets": "Food for my pet"}, FORM_URL="https://forms.coreymcdaniel.com/f/contact", TS_KEY="0x4AAAAAAGO8x-1GqA8GBaR8", GUIDE=CFG.guide, TZ=CFG.tz, HEAT=CFG.heat, MON=["", "Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
 let T='help',C='',N='',O=false,LIM=40,CITY='';
+const ALL=CFG.allTabs===true, TABS=['help','free','cheap','dir'].filter(k=>document.getElementById('sec-'+k));
+const scope=()=>ALL?TABS.map(k=>document.getElementById('sec-'+k)):[document.getElementById('sec-'+T)].filter(Boolean);
+const itemsIn=secs=>secs.flatMap(s=>[...s.querySelectorAll('.item')]);
 const inCity=i=>!CITY||(i.dataset.cities||'').split(' ').some(c=>c=='state'||c==CITY);
 const $=id=>document.getElementById(id);
 /* ---- local time + open/closed labels ---- */
@@ -26,14 +29,14 @@ function status(el,n){const oh=el.dataset.oh?JSON.parse(el.dataset.oh):null;
   if(c)return {open:false,txt:'Closed · opens '+(k==0?'today':k==1?'tomorrow':DN[d])+' '+fmt(c[1])}}
  return {open:false,txt:'Closed'}}
 function tick(){const n=nowLocal();
- document.querySelectorAll('#sec-help .item').forEach(el=>{const s=status(el,n),b=el.querySelector('.status');
+ document.querySelectorAll(ALL?'.item':'#sec-help .item').forEach(el=>{const s=status(el,n),b=el.querySelector('.status');
   el.dataset.open=s&&s.open?'1':'0';if(!s){b.hidden=true;return}b.hidden=false;b.textContent=(s.open?'● ':'○ ')+s.txt;b.className='status '+(s.open?'is-open':'is-closed')});
  if($('winternote'))$('winternote').hidden=!inWinter(n);if($('heatnote'))$('heatnote').hidden=!inHeat(n);if(O)r()}
 /* ---- tabs, categories, needs, search ---- */
 function show(t,keep){if(!$('sec-'+t))t='help';T=t;C='';if(!keep){N='';O=false};$('q').value='';
  LIM=40;['help','free','cheap','dir'].forEach(k=>{if($('tab-'+k))$('tab-'+k).setAttribute('aria-selected',k==t);if($('sec-'+k))$('sec-'+k).hidden=k!=t});
- $('helptools').hidden=t!='help';
- const n={},order=[];$('sec-'+t).querySelectorAll('.item').forEach(i=>{if(!inCity(i))return;const c=i.dataset.cat;if(!(c in n))order.push(c);n[c]=(n[c]||0)+1});
+ $('helptools').hidden=t!='help'&&!ALL;
+ const n={},order=[];itemsIn(ALL?TABS.map(k=>$('sec-'+k)):[$('sec-'+t)]).forEach(i=>{if(!inCity(i))return;const c=i.dataset.cat;if(!(c in n))order.push(c);n[c]=(n[c]||0)+1});
  const cats=(t=='help'||t=='dir')?order:order.slice().sort();
  {const box=$('chips');box.textContent='';const mk=(c,label,on)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',on?'true':'false');b.dataset.c=c;b.textContent=label;box.appendChild(b)};
  mk('','⭐ All topics',true);cats.forEach(c=>mk(c,`${CAT[c]||'⭐'} ${c} (${n[c]})`,false))}
@@ -41,18 +44,25 @@ function show(t,keep){if(!$('sec-'+t))t='help';T=t;C='';if(!keep){N='';O=false};
  $('catname').textContent='All';
  r()}
 function paintNeeds(){document.querySelectorAll('.need').forEach(b=>{const k=b.dataset.need;
- const n=[...document.querySelectorAll('#sec-help .item')].filter(i=>inCity(i)&&(i.dataset.needs||'').split(' ').includes(k)).length;
+ const n=[...document.querySelectorAll(ALL?'#list .item':'#sec-help .item')].filter(i=>inCity(i)&&(i.dataset.needs||'').split(' ').includes(k)).length;
  b.hidden=n==0;if(n==0&&N==k)N=''})}
 const citySel=$('city');
 if(citySel)citySel.addEventListener('change',()=>{CITY=citySel.value;C='';LIM=40;show(T,true)});
-function r(){paintNeeds();const s=$('q').value.toLowerCase().trim();let k=0,v=0;const cap=T=='dir'&&!s;
- $('sec-'+T).querySelectorAll('.item').forEach(i=>{const ok=inCity(i)&&(!C||i.dataset.cat==C)&&(!N||(i.dataset.needs||'').split(' ').includes(N))&&(!O||i.dataset.open=='1')&&i.textContent.toLowerCase().includes(s);if(ok)k++;const vis=ok&&(!cap||k<=LIM);i.hidden=!vis;if(vis)v++});
+function r(){paintNeeds();const s=$('q').value.toLowerCase().trim();let k=0,v=0;
+ // With allTabs, a search, a need button, a category or "Open now only" looks through every tab.
+ const wide=ALL&&!!(s||N||C||O);
+ const secs=wide?TABS.map(k=>$('sec-'+k)):[$('sec-'+T)];
+ if(ALL){TABS.forEach(k=>{$('sec-'+k).hidden=!(wide||k==T)});
+  ['help','free','cheap','dir'].forEach(k=>{if($('tab-'+k))$('tab-'+k).setAttribute('aria-selected',(!wide&&k==T)?'true':'false')})}
+ const cap=T=='dir'&&!s&&!CFG.dirCards&&!wide;
+ secs.forEach(sec=>{let shown=0;sec.querySelectorAll('.item').forEach(i=>{const ok=inCity(i)&&(!C||i.dataset.cat==C)&&(!N||(i.dataset.needs||'').split(' ').includes(N))&&(!O||i.dataset.open=='1')&&i.textContent.toLowerCase().includes(s);if(ok)k++;const vis=ok&&(!cap||k<=LIM);i.hidden=!vis;if(vis){v++;shown++}});
+  if(wide)sec.hidden=shown==0});
  $('count').textContent=v<k?`Showing ${v} of ${k} places`:`Showing ${k} ${k==1?'item':'items'}`;$('empty').hidden=k>0;
  $('morebtn').hidden=!(v<k);if(v<k)$('morebtn').textContent=`Show ${Math.min(100,k-v)} more places`;
  document.querySelectorAll('.need').forEach(b=>b.setAttribute('aria-pressed',b.dataset.need==N));
  $('opennow').setAttribute('aria-pressed',O);
- $('needbar').hidden=!(N||O)||T!='help';$('needtxt').textContent=[N?'Showing help for: '+NEEDL[N]:'',O?'Open right now only':''].filter(Boolean).join(' · ')}
-document.querySelectorAll('.need').forEach(b=>b.onclick=()=>{N=N==b.dataset.need?'':b.dataset.need;show('help',true);
+ $('needbar').hidden=!(N||O)||(T!='help'&&!ALL);$('needtxt').textContent=[N?'Showing help for: '+NEEDL[N]:'',O?'Open right now only':''].filter(Boolean).join(' · ')}
+document.querySelectorAll('.need').forEach(b=>b.onclick=()=>{N=N==b.dataset.need?'':b.dataset.need;show(ALL?T:'help',true);
  $('count').scrollIntoView({behavior:'smooth',block:'start'})});
 $('needclear').onclick=()=>{N='';O=false;r()};
 $('opennow').onclick=()=>{O=!O;tick();r()};
