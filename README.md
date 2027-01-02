@@ -17,7 +17,7 @@ The guides are published on coreymcdaniel.com:
 | New York | New York City, all 5 boroughs | [New York Resources Guide](https://coreymcdaniel.com/new-york-resources-guide/) |
 | New Mexico | Albuquerque and Santa Fe | [New Mexico Resources Guide](https://coreymcdaniel.com/new-mexico-resources-guide/) |
 
-The six guides above are live on coreymcdaniel.com. This repository also includes a [Massachusetts guide](massachusetts-resources-guide/) with statewide help and local services in Boston, Worcester and Springfield. That brings repository coverage to **7 states**.
+The six guides above are live on coreymcdaniel.com. This repository also includes a [Massachusetts guide](massachusetts-resources-guide/) with statewide help and local services in Boston, Worcester, Springfield, Lowell and Lawrence. That brings repository coverage to **7 states**.
 
 Related Arizona directory: [CMD Resource Hub Arizona](https://azhub.coreymcdaniel.com/) ([repository](https://github.com/coreymcdaniel/CMD-Resource-Hub-Arizona)).
 

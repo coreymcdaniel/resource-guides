@@ -2,11 +2,11 @@
   "slug": "massachusetts-resources-guide",
   "state": "Massachusetts",
   "guideName": "Massachusetts Resources Guide",
-  "title": "Massachusetts Resources Guide | Boston, Worcester and Springfield",
+  "title": "Massachusetts Resources Guide | Boston, Worcester, Springfield, Lowell and Lawrence",
   "description": "Find food, shelter, housing, health care, legal help, veterans benefits and jobs across Massachusetts. Includes phone numbers, hours and walk-in locations.",
-  "h1": "Find Help & Resources in Boston, Worcester & Springfield, Massachusetts",
-  "lead": "Statewide help and local services in Boston, Worcester and Springfield. Tap any item to see what it is, its hours, and how to reach it.",
-  "areaLabel": "Boston, Worcester & Springfield",
+  "h1": "Find Help & Resources in Boston, Worcester, Springfield, Lowell & Lawrence, Massachusetts",
+  "lead": "Statewide help and local services in Boston, Worcester, Springfield, Lowell and Lawrence. Tap any item to see what it is, its hours, and how to reach it.",
+  "areaLabel": "Boston, Worcester, Springfield, Lowell & Lawrence",
   "checked": "2026-12-31",
   "timezone": "America/New_York",
   "geoRegion": "US-MA",
@@ -17,7 +17,7 @@
     "Corey McDaniel",
     "Guide by SHOOP111"
   ],
-  "ogAlt": "Massachusetts Resources Guide for Boston, Worcester, Springfield and statewide services",
+  "ogAlt": "Massachusetts Resources Guide for Boston, Worcester, Springfield, Lowell, Lawrence and statewide services",
   "searchPlaceholder": "Try “meals”, “rent” or “SNAP”",
   "cities": [
     {
@@ -31,6 +31,14 @@
     {
       "id": "springfield",
       "name": "Springfield"
+    },
+    {
+      "id": "lowell",
+      "name": "Lowell"
+    },
+    {
+      "id": "lawrence",
+      "name": "Lawrence"
     }
   ],
   "menu": [
@@ -67,7 +75,7 @@
     {
       "state": "Massachusetts",
       "slug": "massachusetts-resources-guide",
-      "area": "Boston, Worcester & Springfield"
+      "area": "Boston, Worcester, Springfield, Lowell & Lawrence"
     }
   ],
   "urgent": [
@@ -99,7 +107,7 @@
       }
     }
   ],
-  "listNote": "All listings checked on December 31, 2026. Hours can change on holidays. Check before traveling if you can. A listed shelter may be full. Choose a city to see local listings together with statewide help.",
+  "listNote": "Lowell and Lawrence listings checked on January 1, 2027. Statewide and other listings checked on December 31, 2026. Hours can change on holidays. Check before traveling if you can. A listed shelter may be full. Choose a city to see local listings together with statewide help.",
   "printNumbers": [
     "Emergency: 911",
     "Referrals: 211 or 877-211-6277",
@@ -111,7 +119,7 @@
     "This guide brings together statewide help and local services in Boston, Worcester and Springfield, Massachusetts, including shelter, food, housing, legal help, health care, veterans services and jobs.",
     "The Massachusetts listings were researched and written by SHOOP111. Each listing links to its official sources. Addresses, hours and phone numbers come from those sources, and the date they were checked is shown on the page."
   ],
-  "footer": "All listings checked on December 31, 2026. Hours can change on holidays. Check before traveling if you can. A listed shelter may be full. Sources are linked on each listing and include Mass.gov, Mass 211, the City of Boston and the organizations listed.",
+  "footer": "Lowell and Lawrence listings checked on January 1, 2027. Statewide and other listings checked on December 31, 2026. Hours can change on holidays. Check before traveling if you can. A listed shelter may be full. Sources are linked on each listing and include Mass.gov, Mass 211, the City of Boston, the City of Lawrence, the City of Lowell and the organizations listed.",
   "listings": [
     {
       "id": "find-a-shelter-for-one-adult",
@@ -1394,6 +1402,733 @@
       ],
       "keywords": "bus subway train ferry public transportation transit CharlieCard discount",
       "verified": "2026-12-31"
+    },
+    {
+      "id": "lowell-family-shelter-applications",
+      "tab": "help",
+      "name": "Lowell family shelter applications",
+      "category": "Shelter & Outreach",
+      "area": "Lowell",
+      "cities": [
+        "lowell"
+      ],
+      "description": "For Massachusetts residents who are pregnant or have a child under 21. Income and housing crisis rules apply. Bring proof of identity and family relationships.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "Office Tue and Thu only, 8 am–5 pm, except state holidays. Call the statewide line to apply by phone.",
+      "address": "131 Davidson Street, Lowell, MA 01852",
+      "phones": [
+        {
+          "number": "866-584-0653",
+          "tel": "+18665840653"
+        }
+      ],
+      "sources": [
+        {
+          "label": "State eligibility and office hours",
+          "url": "https://www.mass.gov/how-to/review-eligibility-apply-for-emergency-assistance-ea-family-shelter"
+        }
+      ],
+      "keywords": "EA children emergency homeless pregnancy families",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "lowell-transitional-living-center",
+      "tab": "help",
+      "name": "Lowell Transitional Living Center",
+      "category": "Shelter & Outreach",
+      "area": "Lowell",
+      "cities": [
+        "lowell"
+      ],
+      "description": "Shelter for individuals. The two state entries for this address disagree on wheelchair access.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "Call before traveling to check access, intake hours and available beds.",
+      "address": "193 Middlesex Street, Lowell, MA 01852",
+      "phones": [
+        {
+          "number": "978-458-9888",
+          "tel": "+19784589888"
+        }
+      ],
+      "sources": [
+        {
+          "label": "State shelter directory",
+          "url": "https://hedfuel.azurewebsites.net/iShelters.aspx"
+        }
+      ],
+      "keywords": "SMOC single adult emergency homeless bed",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "lawrence-family-shelter-applications",
+      "tab": "help",
+      "name": "Lawrence family shelter applications",
+      "category": "Shelter & Outreach",
+      "area": "Lawrence",
+      "cities": [
+        "lawrence"
+      ],
+      "description": "For Massachusetts residents who are pregnant or have a child under 21. Income and housing crisis rules apply. Bring proof of identity and family relationships.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "Office Mon–Fri, 8 am–5 pm, except state holidays. Call the statewide line to apply by phone.",
+      "address": "280 Merrimack Street, Lawrence, MA 01843",
+      "phones": [
+        {
+          "number": "866-584-0653",
+          "tel": "+18665840653"
+        }
+      ],
+      "sources": [
+        {
+          "label": "State eligibility and office hours",
+          "url": "https://www.mass.gov/how-to/review-eligibility-apply-for-emergency-assistance-ea-family-shelter"
+        }
+      ],
+      "keywords": "EA children emergency homeless pregnancy families",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "daybreak-shelter",
+      "tab": "help",
+      "name": "Daybreak Shelter",
+      "category": "Shelter & Outreach",
+      "area": "Lawrence",
+      "cities": [
+        "lawrence"
+      ],
+      "description": "Emergency shelter for men and women. The state lists wheelchair access.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "Call after 11 am to ask for a bed, according to the city.",
+      "address": "19 Winter Street, Lawrence, MA 01841",
+      "phones": [
+        {
+          "number": "978-975-4547",
+          "tel": "+19789754547"
+        }
+      ],
+      "sources": [
+        {
+          "label": "City shelter list and call time",
+          "url": "https://www.cityoflawrence.com/m/newsflash/home/detail/884"
+        },
+        {
+          "label": "State shelter directory",
+          "url": "https://hedfuel.azurewebsites.net/iShelters.aspx"
+        }
+      ],
+      "keywords": "single adult homeless individual accessible",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "catholic-charities-food-pantry",
+      "tab": "help",
+      "name": "Catholic Charities food pantry",
+      "category": "Food & Day Services",
+      "area": "Lowell",
+      "cities": [
+        "lowell"
+      ],
+      "description": "If you or your family need groceries, visit the Merrimack Valley pantry in Lowell.",
+      "needs": [
+        "food"
+      ],
+      "hours": "Mon–Thu, 1–3:30 pm.",
+      "address": "70 Lawrence Street, Lowell, MA 01852",
+      "phones": [
+        {
+          "number": "978-454-9946",
+          "tel": "+19784549946"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Catholic Charities pantry locations and hours",
+          "url": "https://www.ccab.org/basic-needs/food-pantries/"
+        }
+      ],
+      "keywords": "families hunger pantries",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "merrimack-valley-food-bank-mobile-pantry",
+      "tab": "help",
+      "name": "Merrimack Valley Food Bank mobile pantry",
+      "category": "Food & Day Services",
+      "area": "Lowell",
+      "cities": [
+        "lowell"
+      ],
+      "description": "Monthly groceries for homebound older adults and people with disabilities in Greater Lowell who need food and cannot get to a pantry.",
+      "needs": [
+        "food"
+      ],
+      "hours": "Call about home delivery, eligibility and dietary needs.",
+      "phones": [
+        {
+          "number": "978-454-7272",
+          "tel": "+19784547272"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mobile pantry and referrals",
+          "url": "https://mvfb.org/programs/mobile-pantry/"
+        }
+      ],
+      "keywords": "seniors home delivery disability groceries referral",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "lowell-senior-center-meals",
+      "tab": "help",
+      "name": "Lowell Senior Center meals",
+      "category": "Food & Day Services",
+      "area": "Lowell",
+      "cities": [
+        "lowell"
+      ],
+      "description": "For ages 60 and up. Donations are optional ($1 breakfast, $2 lunch). Lowell residents 60 and up can call ahead about a free ride. Rides vary by day.",
+      "needs": [
+        "food"
+      ],
+      "hours": "Daily breakfast 7–8 am and lunch 10:30–11:30 am. Special events can change the schedule.",
+      "address": "276 Broadway Street, Lowell, MA 01852",
+      "phones": [
+        {
+          "number": "978-674-4131",
+          "tel": "+19786744131"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Meal times and rides",
+          "url": "https://www.lowellma.gov/404/Activities-Services"
+        },
+        {
+          "label": "Donations and schedule changes",
+          "url": "https://www.lowellma.gov/425/Senior-Resources"
+        },
+        {
+          "label": "Center location",
+          "url": "https://www.lowellma.gov/373/Senior-Center"
+        }
+      ],
+      "keywords": "seniors transportation older adults",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "lowell-wic-clinic",
+      "tab": "help",
+      "name": "Lowell WIC clinic",
+      "category": "Food & Day Services",
+      "area": "Lowell",
+      "cities": [
+        "lowell"
+      ],
+      "description": "Free food for eligible pregnant, new or breastfeeding mothers and children under 5. WIC checks income and nutrition needs. Call for an appointment.",
+      "needs": [
+        "food"
+      ],
+      "hours": "Mon, Tue and Thu, 9 am–5 pm. Wed, 11 am–7 pm. Fri, 8:30 am–4:30 pm. One Sat a month, 9 am–1 pm. Call for the date.",
+      "address": "45–47 Kirk Street, 1st floor, Lowell, MA 01852",
+      "phones": [
+        {
+          "number": "978-454-6397",
+          "tel": "+19784546397"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lowell clinic hours",
+          "url": "https://www.mass.gov/locations/lowell-wic-program-main-clinic"
+        },
+        {
+          "label": "WIC eligibility",
+          "url": "https://www.mass.gov/info-details/check-eligibility-for-wic"
+        },
+        {
+          "label": "How to apply",
+          "url": "https://www.mass.gov/how-to/apply-for-the-women-infants-children-wic-nutrition-program"
+        }
+      ],
+      "keywords": "baby babies infants families pregnancy",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "cor-unum-meal-center",
+      "tab": "help",
+      "name": "Cor Unum Meal Center",
+      "category": "Food & Day Services",
+      "area": "Lawrence",
+      "cities": [
+        "lawrence"
+      ],
+      "description": "Free meals for anyone in need. Meals are served on Salem Street.",
+      "needs": [
+        "food"
+      ],
+      "hours": "Every day, breakfast 6–7 am and dinner 4:30–5:30 pm.",
+      "address": "191 Salem Street, Lawrence, MA 01843",
+      "phones": [
+        {
+          "number": "978-688-8900",
+          "tel": "+19786888900"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cor Unum meal times",
+          "url": "https://www.corunummealcenter.org/"
+        },
+        {
+          "label": "Dining location and phone",
+          "url": "https://www.corunummealcenter.org/contact-1"
+        }
+      ],
+      "keywords": "supper hunger hot meal",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "lawrence-wic-clinic",
+      "tab": "help",
+      "name": "Lawrence WIC clinic",
+      "category": "Food & Day Services",
+      "area": "Lawrence",
+      "cities": [
+        "lawrence"
+      ],
+      "description": "Free food for eligible pregnant, new or breastfeeding mothers and children under 5. WIC checks income and nutrition needs. Call for an appointment.",
+      "needs": [
+        "food"
+      ],
+      "hours": "Mon–Wed and Fri, 8:30 am–4:30 pm. Thu, 10 am–6 pm. Closed the last Wed of the month. One Sat a month, 8 am–3 pm. Call for the date.",
+      "address": "305 Essex Street, 2nd floor, Lawrence, MA 01840",
+      "phones": [
+        {
+          "number": "978-681-4960",
+          "tel": "+19786814960"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lawrence appointments and closures",
+          "url": "https://www.glcac.org/lawrence-women-infants-and-children-wic/"
+        },
+        {
+          "label": "State clinic hours",
+          "url": "https://www.mass.gov/locations/lawrence-wic-program-main-clinic"
+        },
+        {
+          "label": "WIC eligibility",
+          "url": "https://www.mass.gov/info-details/check-eligibility-for-wic"
+        }
+      ],
+      "keywords": "baby babies infants families pregnancy",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "community-teamwork-rental-assistance",
+      "tab": "help",
+      "name": "Community Teamwork rental assistance",
+      "category": "Housing & Utilities",
+      "area": "Lowell and Lawrence",
+      "cities": [
+        "lowell",
+        "lawrence"
+      ],
+      "description": "If you face eviction, foreclosure or a utility shutoff, ask about emergency help through RAFT. Income limits depend on your town and household size.",
+      "needs": [
+        "bills"
+      ],
+      "hours": "Call the RAFT information line for help applying. The state also takes applications online.",
+      "phones": [
+        {
+          "number": "978-459-0551",
+          "tel": "+19784590551"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Community Teamwork housing contacts",
+          "url": "https://www.commteam.org/program/housing-supports/"
+        },
+        {
+          "label": "State RAFT requirements and application",
+          "url": "https://www.mass.gov/how-to/apply-for-raft-emergency-help-for-housing-costs"
+        }
+      ],
+      "keywords": "rent tenants bills homeless utilities mortgage",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "greater-lawrence-community-action-council-housing-help",
+      "tab": "help",
+      "name": "Greater Lawrence Community Action Council housing help",
+      "category": "Housing & Utilities",
+      "area": "Lawrence",
+      "cities": [
+        "lawrence"
+      ],
+      "description": "For people at risk of homelessness or homeless for a long time. Ask about rent assistance or help for families of Lawrence public school students.",
+      "needs": [
+        "bills"
+      ],
+      "hours": "Mon–Fri, 8:30 am–4:30 pm. Choose option 7.",
+      "address": "305 Essex Street, 2nd floor, Lawrence, MA 01840",
+      "phones": [
+        {
+          "number": "978-681-4900",
+          "tel": "+19786814900"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Local housing programs",
+          "url": "https://www.glcac.org/housing-assistance/"
+        }
+      ],
+      "keywords": "eviction homeless utilities RAFT GLCAC rent",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "greater-lawrence-heating-assistance",
+      "tab": "help",
+      "name": "Greater Lawrence heating assistance",
+      "category": "Housing & Utilities",
+      "area": "Lawrence",
+      "cities": [
+        "lawrence"
+      ],
+      "description": "HEAP may pay part of your winter heating bill even if heat is in your rent. Income limits apply. New applicants need a phone or in-person interview.",
+      "needs": [
+        "bills"
+      ],
+      "hours": "Mon–Fri, 8:30 am–4:30 pm. Nov–Apr, Thu 4:30–6 pm by appointment only.",
+      "address": "305 Essex Street, 2nd floor, Lawrence, MA 01840",
+      "phones": [
+        {
+          "number": "978-681-4950",
+          "tel": "+19786814950",
+          "label": "Applications"
+        },
+        {
+          "number": "978-681-4955",
+          "tel": "+19786814955",
+          "label": "Heating emergencies"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Application steps and emergency number",
+          "url": "https://www.glcac.org/home-energy-assistance/"
+        }
+      ],
+      "keywords": "fuel energy gas electric utility bills LIHEAP GLCAC",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "northeast-legal-aid",
+      "tab": "help",
+      "name": "Northeast Legal Aid",
+      "category": "Legal Help",
+      "area": "Lowell and Lawrence",
+      "cities": [
+        "lowell",
+        "lawrence"
+      ],
+      "description": "Free civil legal help. Income and asset limits generally apply. Exceptions include people 60 or older and some crime victims. Interpreters are free.",
+      "hours": "Phone Mon–Fri, 9 am–1 pm. Walk in Mon–Thu, 9 am–1 pm or 2–4 pm. Call about holiday changes.",
+      "address": "35 John Street, Suite 302, Lowell, MA 01852 · 50 Island Street, Suite 203A, Lawrence, MA 01840",
+      "phones": [
+        {
+          "number": "978-458-1465",
+          "tel": "+19784581465"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Eligibility and intake forms",
+          "url": "https://www.northeastlegalaid.org/get-legal-help"
+        },
+        {
+          "label": "Office hours and locations",
+          "url": "https://www.northeastlegalaid.org/contact-us"
+        }
+      ],
+      "keywords": "lawyer housing eviction benefits low income interpreter Spanish Khmer",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "lowell-senior-center-equipment-loans",
+      "tab": "help",
+      "name": "Lowell Senior Center equipment loans",
+      "category": "Health & Older Adults",
+      "area": "Lowell",
+      "cities": [
+        "lowell"
+      ],
+      "description": "Lowell seniors can borrow wheelchairs, walkers, canes, shower chairs and toilet rails. The outreach team helps Lowell residents 60 and older find care and get help with benefits.",
+      "needs": [
+        "health"
+      ],
+      "hours": "Call first to check equipment availability.",
+      "address": "276 Broadway Street, Lowell, MA 01852",
+      "phones": [
+        {
+          "number": "978-674-4131",
+          "tel": "+19786744131",
+          "label": "Equipment"
+        },
+        {
+          "number": "978-674-1166",
+          "tel": "+19786741166",
+          "label": "Outreach"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Equipment loans",
+          "url": "https://www.lowellma.gov/425/Senior-Resources"
+        },
+        {
+          "label": "Outreach team",
+          "url": "https://www.lowellma.gov/404/Activities-Services"
+        },
+        {
+          "label": "Center location",
+          "url": "https://www.lowellma.gov/373/Senior-Center"
+        }
+      ],
+      "keywords": "medical mobility aids disability elder aging",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "health-insurance-navigator",
+      "tab": "help",
+      "name": "Health insurance navigator",
+      "category": "Health & Older Adults",
+      "area": "Lawrence",
+      "cities": [
+        "lawrence"
+      ],
+      "description": "Greater Lawrence residents can get help choosing and enrolling in health coverage, including MassHealth.",
+      "needs": [
+        "health"
+      ],
+      "hours": "Mon–Fri, 8:30 am–4:30 pm. Call for an appointment to shorten the wait.",
+      "address": "305 Essex Street, 2nd floor, Lawrence, MA 01840",
+      "phones": [
+        {
+          "number": "978-620-4784",
+          "tel": "+19786204784"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Greater Lawrence enrollment help",
+          "url": "https://www.glcac.org/health-insurance-navigator/"
+        }
+      ],
+      "keywords": "GLCAC healthcare Medicaid health connector insurance benefits",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "lawrence-senior-center",
+      "tab": "help",
+      "name": "Lawrence Senior Center",
+      "category": "Health & Older Adults",
+      "area": "Lawrence",
+      "cities": [
+        "lawrence"
+      ],
+      "description": "Older adults can ask about meals, transportation, housing help and health and social services.",
+      "needs": [
+        "health"
+      ],
+      "hours": "Call to confirm hours and the schedule for the service you need.",
+      "address": "155 Haverhill Street, Lawrence, MA 01840",
+      "phones": [
+        {
+          "number": "978-620-3550",
+          "tel": "+19786203550"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lawrence Council on Aging",
+          "url": "https://www.cityoflawrence.com/265/Council-on-Aging-Senior-Center"
+        }
+      ],
+      "keywords": "seniors elder aging food rides",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "lowell-veterans-services",
+      "tab": "help",
+      "name": "Lowell Veterans Services",
+      "category": "Veterans & Families",
+      "area": "Lowell",
+      "cities": [
+        "lowell"
+      ],
+      "description": "Help applying for veterans’ benefits. Veterans and dependents with limited means can ask about financial and medical aid. Survivors can ask about federal benefits.",
+      "hours": "Mon–Fri, 7 am–3 pm.",
+      "address": "276 Broadway Street, 2nd floor, Lowell, MA 01852",
+      "phones": [
+        {
+          "number": "978-674-4066",
+          "tel": "+19786744066"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lowell benefits and office hours",
+          "url": "https://www.lowellma.gov/431/Veterans-Services"
+        }
+      ],
+      "keywords": "military family VSO",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "lawrence-veterans-services",
+      "tab": "help",
+      "name": "Lawrence Veterans Services",
+      "category": "Veterans & Families",
+      "area": "Lawrence",
+      "cities": [
+        "lawrence"
+      ],
+      "description": "Veterans and their dependents can ask for help with benefits, care and local resources.",
+      "hours": "Call the department to check office hours before visiting.",
+      "address": "200 Common Street, Suite 2, Lawrence, MA 01840",
+      "phones": [
+        {
+          "number": "978-620-3282",
+          "tel": "+19786203282"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lawrence veterans’ office",
+          "url": "https://www.cityoflawrence.com/211/Veterans-Services"
+        }
+      ],
+      "keywords": "military family VSO",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "masshire-lowell-career-center",
+      "tab": "help",
+      "name": "MassHire Lowell Career Center",
+      "category": "Jobs, Computers & Travel",
+      "area": "Lowell",
+      "cities": [
+        "lowell"
+      ],
+      "description": "Free job search resources and training for area job seekers. The free resource room has Wi-Fi, computers, printers, scanners and phones. Wheelchair accessible.",
+      "needs": [
+        "job"
+      ],
+      "hours": "Mon, Wed and Thu, 8 am–5 pm. Tue, 8 am–8 pm. Fri, 8 am–noon.",
+      "address": "107 Merrimack Street, 2nd floor, Lowell, MA 01852",
+      "phones": [
+        {
+          "number": "978-458-2503",
+          "tel": "+19784582503"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lowell services and hours",
+          "url": "https://www.mass.gov/locations/masshire-lowell-career-center"
+        },
+        {
+          "label": "Center contact details",
+          "url": "https://masshirelowellcc.com/about/contact/"
+        }
+      ],
+      "keywords": "employment internet printer work",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "masshire-lowell-young-adult-career-center",
+      "tab": "help",
+      "name": "MassHire Lowell Young Adult Career Center",
+      "category": "Jobs, Computers & Travel",
+      "area": "Lowell",
+      "cities": [
+        "lowell"
+      ],
+      "description": "Ages 14–24 in Greater Lowell. Call to sign up for the required seminar. Get help with résumés, job searches and referrals. Wheelchair accessible.",
+      "needs": [
+        "job"
+      ],
+      "hours": "Mon, Wed and Thu, 8 am–5 pm. Tue, 8 am–8 pm. Fri, 8 am–noon.",
+      "address": "10 Hall Street, Lowell, MA 01854",
+      "phones": [
+        {
+          "number": "978-458-2503",
+          "tel": "+19784582503"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Young adult services and seminar",
+          "url": "https://www.mass.gov/locations/masshire-lowell-young-adult-career-center"
+        },
+        {
+          "label": "Who can apply",
+          "url": "https://masshirelowellcc.com/youth/"
+        },
+        {
+          "label": "MassHire locations",
+          "url": "https://masshirelowellcc.com/about/contact/"
+        }
+      ],
+      "keywords": "youth work training employment resume teens",
+      "verified": "2027-01-01"
+    },
+    {
+      "id": "masshire-merrimack-valley-career-center",
+      "tab": "help",
+      "name": "MassHire Merrimack Valley Career Center",
+      "category": "Jobs, Computers & Travel",
+      "area": "Lawrence",
+      "cities": [
+        "lawrence"
+      ],
+      "description": "Free job search resources and training for Merrimack Valley job seekers. Wheelchair accessible. Parking on site.",
+      "needs": [
+        "job"
+      ],
+      "hours": "Mon, Tue, Thu and Fri, 8 am–4:30 pm. Wed, 8 am–noon.",
+      "address": "439 South Union Street, Suite 208, Lawrence, MA",
+      "phones": [
+        {
+          "number": "978-722-7000",
+          "tel": "+19787227000"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lawrence services and hours",
+          "url": "https://www.mass.gov/locations/masshire-merrimack-valley-career-center"
+        },
+        {
+          "label": "Career center contact details",
+          "url": "https://masshiremvcc.com/"
+        }
+      ],
+      "keywords": "employment work",
+      "verified": "2027-01-01"
     }
   ]
 }
