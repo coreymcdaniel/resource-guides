@@ -9,7 +9,7 @@ Please keep this project about help and local services for people in need. Finan
 - Guides for the 43 states that are not covered yet, until all 50 states are included. Covered today: Arizona, California, Nevada, Colorado, New York, New Mexico and Massachusetts.
 - More cities within each state, organized clearly by state and city.
 - Ideas for other resources and services that would help people in each city, such as veterans assistance.
-- A clearer, more user-friendly design that is easy to read, including on phones.
+- Following the design of the existing guides. New guides are built with the shared template, described in [template/README.md](template/README.md).
 - Corrections to outdated phone numbers, addresses, hours, eligibility or links.
 
 ## Ways to contribute

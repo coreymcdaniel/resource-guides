@@ -1,0 +1,1399 @@
+{
+  "slug": "massachusetts-resources-guide",
+  "state": "Massachusetts",
+  "guideName": "Massachusetts Resources Guide",
+  "title": "Massachusetts Resources Guide | Boston, Worcester and Springfield",
+  "description": "Find food, shelter, housing, health care, legal help, veterans benefits and jobs across Massachusetts. Includes phone numbers, hours and walk-in locations.",
+  "h1": "Find Help & Resources in Boston, Worcester & Springfield, Massachusetts",
+  "lead": "Statewide help and local services in Boston, Worcester and Springfield. Tap any item to see what it is, its hours, and how to reach it.",
+  "areaLabel": "Boston, Worcester & Springfield",
+  "checked": "2026-12-31",
+  "timezone": "America/New_York",
+  "geoRegion": "US-MA",
+  "geoPlace": "Boston",
+  "liveOnCoreySite": false,
+  "reportFallbackGuide": "colorado-resources-guide",
+  "credits": [
+    "Corey McDaniel",
+    "Guide by SHOOP111"
+  ],
+  "ogAlt": "Massachusetts Resources Guide for Boston, Worcester, Springfield and statewide services",
+  "searchPlaceholder": "Try “meals”, “rent” or “SNAP”",
+  "cities": [
+    {
+      "id": "boston",
+      "name": "Boston"
+    },
+    {
+      "id": "worcester",
+      "name": "Worcester"
+    },
+    {
+      "id": "springfield",
+      "name": "Springfield"
+    }
+  ],
+  "menu": [
+    {
+      "state": "Arizona",
+      "slug": "az-resource-guide",
+      "area": "Phoenix & Tempe"
+    },
+    {
+      "state": "California",
+      "slug": "california-resources-guide",
+      "area": "Los Angeles area"
+    },
+    {
+      "state": "Nevada",
+      "slug": "nevada-resources-guide",
+      "area": "Las Vegas"
+    },
+    {
+      "state": "Colorado",
+      "slug": "colorado-resources-guide",
+      "area": "Denver & Colorado Springs"
+    },
+    {
+      "state": "New York",
+      "slug": "new-york-resources-guide",
+      "area": "New York City"
+    },
+    {
+      "state": "New Mexico",
+      "slug": "new-mexico-resources-guide",
+      "area": "Albuquerque & Santa Fe"
+    },
+    {
+      "state": "Massachusetts",
+      "slug": "massachusetts-resources-guide",
+      "area": "Boston, Worcester & Springfield"
+    }
+  ],
+  "urgent": [
+    {
+      "text": "Emergency: call 911.",
+      "phones": {
+        "911": "911"
+      }
+    },
+    {
+      "text": "For free, confidential referrals any time, call 211. If 211 won’t connect, try 877-211-6277.",
+      "phones": {
+        "211": "211",
+        "877-211-6277": "+18772116277"
+      }
+    },
+    {
+      "text": "For non-emergency city services in Boston, call 311 or 617-635-4500 any time.",
+      "phones": {
+        "311": "311",
+        "617-635-4500": "+16176354500"
+      }
+    },
+    {
+      "text": "Domestic or dating violence: call 877-785-2020 for SafeLink statewide, day or night. Interpreters are available. For Mass Relay, dial 711.",
+      "phones": {
+        "877-785-2020": "+18777852020",
+        "711": "711"
+      }
+    }
+  ],
+  "listNote": "All listings checked on December 31, 2026. Hours can change on holidays. Check before traveling if you can. A listed shelter may be full. Choose a city to see local listings together with statewide help.",
+  "printNumbers": [
+    "Emergency: 911",
+    "Referrals: 211 or 877-211-6277",
+    "Boston 311: 311 or 617-635-4500",
+    "SafeLink: 877-785-2020",
+    "Mass Relay: 711"
+  ],
+  "about": [
+    "This guide brings together statewide help and local services in Boston, Worcester and Springfield, Massachusetts, including shelter, food, housing, legal help, health care, veterans services and jobs.",
+    "The Massachusetts listings were researched and written by SHOOP111. Each listing links to its official sources. Addresses, hours and phone numbers come from those sources, and the date they were checked is shown on the page."
+  ],
+  "footer": "All listings checked on December 31, 2026. Hours can change on holidays. Check before traveling if you can. A listed shelter may be full. Sources are linked on each listing and include Mass.gov, Mass 211, the City of Boston and the organizations listed.",
+  "listings": [
+    {
+      "id": "find-a-shelter-for-one-adult",
+      "tab": "help",
+      "name": "Find a shelter for one adult",
+      "category": "Shelter & Outreach",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "If you are 18 or older, check the state directory for shelter numbers and wheelchair access. Ask the shelter directly about beds and how to get in. Mass 211 can help you find a place to call.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "Mass 211 answers day and night.",
+      "phones": [
+        {
+          "number": "211",
+          "tel": "211"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Adult shelter directory",
+          "url": "https://hedfuel.azurewebsites.net/iShelters.aspx"
+        },
+        {
+          "label": "State shelter advice",
+          "url": "https://www.mass.gov/orgs/emergency-housing-help-programs"
+        },
+        {
+          "label": "Mass 211",
+          "url": "https://mass211.org/about-us"
+        }
+      ],
+      "keywords": "individual single homeless emergency housing accessible bed shelters",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "emergency-family-shelter",
+      "tab": "help",
+      "name": "Emergency family shelter",
+      "category": "Shelter & Outreach",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "For Massachusetts residents who are pregnant or have a child under 21. Income must be at or below 115% of the federal poverty guidelines. A qualifying crisis, such as a no-fault eviction or risk of domestic violence, is also required. Ask for a Homeless Coordinator to apply.",
+      "needs": [
+        "sleep",
+        "safe"
+      ],
+      "hours": "Mon–Fri, except state holidays. The state lists 8 am–5 pm for phone applications and 9 am–5 pm for intake questions and status checks. Apply online anytime.",
+      "phones": [
+        {
+          "number": "866-584-0653",
+          "tel": "+18665840653"
+        }
+      ],
+      "sources": [
+        {
+          "label": "State requirements, offices and application",
+          "url": "https://www.mass.gov/how-to/review-eligibility-apply-for-emergency-assistance-ea-family-shelter"
+        }
+      ],
+      "keywords": "EA children parents housing pregnancy families homelessness",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "housing-help-for-young-people",
+      "tab": "help",
+      "name": "Housing help for young people",
+      "category": "Shelter & Outreach",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "Under 25 and staying with friends, at risk of losing your housing or already without a home? Ask Mass 211 for your local youth housing service. You can ask for help in your language.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "Every day, 24 hours.",
+      "phones": [
+        {
+          "number": "211",
+          "tel": "211"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Massachusetts youth resources",
+          "url": "https://www.mass.gov/youth-young-adult-resources"
+        },
+        {
+          "label": "Mass 211",
+          "url": "https://mass211.org/about-us"
+        }
+      ],
+      "keywords": "couch surfing teen homeless young adult",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "safelink-domestic-violence-hotline",
+      "tab": "help",
+      "name": "SafeLink domestic violence hotline",
+      "category": "Shelter & Outreach",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "Anyone affected by domestic or dating violence can speak confidentially with an advocate. Ask about safety planning, local programs or concerns about someone else. Help is available in English and Spanish, with interpreters in over 130 languages.",
+      "needs": [
+        "sleep",
+        "safe"
+      ],
+      "hours": "Toll-free, 24 hours every day. For Mass Relay in Massachusetts, dial 711 and ask for the hotline.",
+      "phones": [
+        {
+          "number": "877-785-2020",
+          "tel": "+18777852020",
+          "label": "SafeLink"
+        },
+        {
+          "number": "711",
+          "tel": "711",
+          "label": "Relay"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Casa Myrna SafeLink",
+          "url": "https://casamyrna.org/get-support/safelink/"
+        }
+      ],
+      "keywords": "safe link abuse family crisis partner",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "southampton-mens-shelter",
+      "tab": "help",
+      "name": "Southampton Men’s Shelter",
+      "category": "Shelter & Outreach",
+      "area": "Boston",
+      "cities": [
+        "boston"
+      ],
+      "description": "For men 18 and older. You can go directly without calling first. The state lists no wheelchair access here.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "Open 24 hours every day.",
+      "address": "112 Southampton Street, Boston, MA 02118",
+      "phones": [
+        {
+          "number": "617-534-4440",
+          "tel": "+16175344440"
+        }
+      ],
+      "sources": [
+        {
+          "label": "City walk-in policy",
+          "url": "https://www.boston.gov/government/cabinets/boston-public-health-commission/homeless-services"
+        },
+        {
+          "label": "City contact list",
+          "url": "https://www.boston.gov/departments/housing/services-those-experiencing-homeless"
+        },
+        {
+          "label": "State access details",
+          "url": "https://hedfuel.azurewebsites.net/iShelters.aspx"
+        }
+      ],
+      "keywords": "homeless adult bed emergency male man",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "woods-mullen-womens-shelter",
+      "tab": "help",
+      "name": "Woods Mullen Women’s Shelter",
+      "category": "Shelter & Outreach",
+      "area": "Boston",
+      "cities": [
+        "boston"
+      ],
+      "description": "For women 18 and older. You can go directly without calling first. The state lists wheelchair access. The city lists the first number for Woods Mullen. The state lists the second, which the city gives to providers making referrals.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "Open 24 hours every day.",
+      "address": "794 Massachusetts Avenue, Boston, MA 02118",
+      "phones": [
+        {
+          "number": "617-534-7100",
+          "tel": "+16175347100",
+          "label": "Shelter"
+        },
+        {
+          "number": "617-534-4440",
+          "tel": "+16175344440",
+          "label": "Referrals"
+        }
+      ],
+      "sources": [
+        {
+          "label": "City walk-in policy",
+          "url": "https://www.boston.gov/government/cabinets/boston-public-health-commission/homeless-services"
+        },
+        {
+          "label": "City contact list",
+          "url": "https://www.boston.gov/departments/housing/services-those-experiencing-homeless"
+        },
+        {
+          "label": "State access details",
+          "url": "https://hedfuel.azurewebsites.net/iShelters.aspx"
+        }
+      ],
+      "keywords": "homeless adult bed emergency accessible female woman",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "boston-night-center",
+      "tab": "help",
+      "name": "Boston Night Center",
+      "category": "Shelter & Outreach",
+      "area": "Boston",
+      "cities": [
+        "boston"
+      ],
+      "description": "Overnight drop-in space for men and women. There are no beds. Couples can stay together. People are admitted in order of arrival until the center fills up.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "Every night, 8:30 pm–6:30 am.",
+      "address": "31 Bowker Street, Boston, MA 02114",
+      "phones": [
+        {
+          "number": "857-296-0322",
+          "tel": "+18572960322"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bay Cove drop-in details",
+          "url": "https://baycovehumanservices.org/homeless-services"
+        },
+        {
+          "label": "State shelter directory",
+          "url": "https://hedfuel.azurewebsites.net/iShelters.aspx"
+        }
+      ],
+      "keywords": "nighttime warm shelter homeless",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "bridge-over-troubled-waters",
+      "tab": "help",
+      "name": "Bridge Over Troubled Waters",
+      "category": "Shelter & Outreach",
+      "area": "Boston",
+      "cities": [
+        "boston"
+      ],
+      "description": "Young people in Greater Boston can call about immediate shelter or visit the drop-in center. The city lists ages 14–24. Ask about meals, showers, laundry or the mobile medical van.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "Walk in Mon–Fri, 9 am–5 pm. Call 24 hours a day. An answering service takes calls after 5 pm.",
+      "address": "47 West Street, Boston, MA 02111",
+      "phones": [
+        {
+          "number": "617-423-9575",
+          "tel": "+16174239575"
+        }
+      ],
+      "sources": [
+        {
+          "label": "How to reach Bridge",
+          "url": "https://bridgeotw.org/get-help/"
+        },
+        {
+          "label": "City youth services",
+          "url": "https://www.boston.gov/departments/housing/services-those-experiencing-homeless"
+        }
+      ],
+      "keywords": "teen youth homeless health food young adults",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "greater-worcester-housing-connection",
+      "tab": "help",
+      "name": "Greater Worcester Housing Connection",
+      "category": "Shelter & Outreach",
+      "area": "Worcester",
+      "cities": [
+        "worcester"
+      ],
+      "description": "The state lists this shelter for individuals age 18 and older as wheelchair accessible. Call to ask about available beds, arrival times and the intake process.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "The directory does not list intake hours.",
+      "address": "25 Queen Street, Worcester, MA",
+      "phones": [
+        {
+          "number": "508-757-0103",
+          "tel": "+15087570103"
+        }
+      ],
+      "sources": [
+        {
+          "label": "State shelter directory",
+          "url": "https://hedfuel.azurewebsites.net/iShelters.aspx"
+        },
+        {
+          "label": "How individual shelters work",
+          "url": "https://www.mass.gov/orgs/emergency-housing-help-programs"
+        }
+      ],
+      "keywords": "SMOC homeless adult emergency",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "friends-of-the-homeless-shelter",
+      "tab": "help",
+      "name": "Friends of the Homeless shelter",
+      "category": "Shelter & Outreach",
+      "area": "Springfield",
+      "cities": [
+        "springfield"
+      ],
+      "description": "Overnight shelter for men and women 18 and older. Guests have access to showers and laundry. The state lists wheelchair access. Call about beds and arrival times.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "The resource center opens during the day. Call for shelter check-in hours.",
+      "address": "755 Worthington Street, Springfield, MA 01105",
+      "phones": [
+        {
+          "number": "413-732-3069",
+          "tel": "+14137323069"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CSO shelter and day services",
+          "url": "https://www.csoinc.org/housing-homeless-services"
+        },
+        {
+          "label": "State access details",
+          "url": "https://hedfuel.azurewebsites.net/iShelters.aspx"
+        }
+      ],
+      "keywords": "adult homeless emergency accessible",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "project-bread-foodsource-hotline",
+      "tab": "help",
+      "name": "Project Bread FoodSource Hotline",
+      "category": "Food & Day Services",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "Ask for a nearby food pantry, free meals for children or help applying for SNAP. Free and confidential for all Massachusetts residents. Help is available in 180 languages.",
+      "needs": [
+        "food"
+      ],
+      "hours": "Mon–Fri, 8 am–7 pm. Sat, 10 am–2 pm.",
+      "phones": [
+        {
+          "number": "800-645-8333",
+          "tel": "+18006458333"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Project Bread food assistance",
+          "url": "https://projectbread.org/get-help"
+        }
+      ],
+      "keywords": "groceries hunger benefits kids children pantries",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "snap-grocery-benefits",
+      "tab": "help",
+      "name": "SNAP grocery benefits",
+      "category": "Food & Day Services",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "Press 7 to apply by phone. Eligibility depends on your household, income and certain expenses. The Department of Transitional Assistance has interpreters in over 100 languages.",
+      "needs": [
+        "food"
+      ],
+      "hours": "Mon–Fri, 8:15 am–4:45 pm.",
+      "phones": [
+        {
+          "number": "877-382-2363",
+          "tel": "+18773822363"
+        }
+      ],
+      "sources": [
+        {
+          "label": "State SNAP application",
+          "url": "https://www.mass.gov/how-to/supplemental-nutrition-assistance-program-snap-formerly-known-as-food-stamps"
+        }
+      ],
+      "keywords": "EBT groceries food stamps DTA children",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "wic-nutrition-support",
+      "tab": "help",
+      "name": "WIC nutrition support",
+      "category": "Food & Day Services",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "For children under 5, new mothers and people who are pregnant or breastfeeding. Staff check nutrition and income requirements. Receiving SNAP meets the income requirement.",
+      "needs": [
+        "food"
+      ],
+      "hours": "Mon–Fri, 9 am–5 pm. Leave a name and number if you reach a recording.",
+      "phones": [
+        {
+          "number": "800-942-1007",
+          "tel": "+18009421007"
+        }
+      ],
+      "sources": [
+        {
+          "label": "State WIC eligibility",
+          "url": "https://www.mass.gov/info-details/check-eligibility-for-wic"
+        },
+        {
+          "label": "Local WIC offices",
+          "url": "https://www.mass.gov/orgs/women-infants-children-nutrition-program"
+        }
+      ],
+      "keywords": "baby babies infants families pregnancy",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "st-francis-house",
+      "tab": "help",
+      "name": "St. Francis House",
+      "category": "Food & Day Services",
+      "area": "Boston",
+      "cities": [
+        "boston"
+      ],
+      "description": "Visit the lobby hospitality desk if this is your first time. The day shelter offers meals, clothing, mail and ID services.",
+      "needs": [
+        "food"
+      ],
+      "hours": "Every day. Breakfast 7–9 am. Lunch 11:30 am–1 pm.",
+      "address": "39 Boylston Street, Boston, MA 02116",
+      "phones": [
+        {
+          "number": "617-542-4211",
+          "tel": "+16175424211"
+        }
+      ],
+      "sources": [
+        {
+          "label": "St. Francis House day shelter",
+          "url": "https://stfrancishouse.org/day-shelter/"
+        }
+      ],
+      "keywords": "homeless address identification mail",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "the-mustard-seed",
+      "tab": "help",
+      "name": "The Mustard Seed",
+      "category": "Food & Day Services",
+      "area": "Worcester",
+      "cities": [
+        "worcester"
+      ],
+      "description": "Stop by for a weekday dinner or visit the food pantry. Ask about any requirements before your first trip.",
+      "needs": [
+        "food"
+      ],
+      "hours": "Dinner Mon–Fri, 5–6:30 pm. Pantry Tue, 4:30–6:30 pm and Wed, 3:45–5:15 pm.",
+      "address": "93 Piedmont Street, Worcester, MA 01609",
+      "phones": [
+        {
+          "number": "508-754-7098",
+          "tel": "+15087547098"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mustard Seed meal and pantry hours",
+          "url": "https://www.mustardseedcw.org/"
+        }
+      ],
+      "keywords": "meals groceries",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "friendly-house-food-pantry",
+      "tab": "help",
+      "name": "Friendly House food pantry",
+      "category": "Food & Day Services",
+      "area": "Worcester",
+      "cities": [
+        "worcester"
+      ],
+      "description": "Bring proof of address. The Wall Street pantry serves 01602, 01604, parts of 01605 and 01606. Call to check whether your address is covered.",
+      "needs": [
+        "food"
+      ],
+      "hours": "Mon, Wed and Fri, 9:30 am–4:30 pm.",
+      "address": "36 Wall Street, Worcester, MA 01604",
+      "phones": [
+        {
+          "number": "508-755-4362",
+          "tel": "+15087554362"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Friendly House food pantries",
+          "url": "https://www.friendlyhousema.org/programs/food-security/"
+        },
+        {
+          "label": "More Worcester County pantries",
+          "url": "https://foodbank.org/find-food/"
+        }
+      ],
+      "keywords": "groceries emergency",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "friends-of-the-homeless-meals",
+      "tab": "help",
+      "name": "Friends of the Homeless meals",
+      "category": "Food & Day Services",
+      "area": "Springfield",
+      "cities": [
+        "springfield"
+      ],
+      "description": "Anyone who needs food can come for community meals on Worthington Street. Meals are served every day of the year.",
+      "needs": [
+        "food"
+      ],
+      "hours": "Breakfast 8–9 am. Lunch noon–1 pm. Dinner 4:30–5:30 pm.",
+      "address": "755 Worthington Street, Springfield, MA 01105",
+      "phones": [
+        {
+          "number": "413-732-3069",
+          "tel": "+14137323069"
+        }
+      ],
+      "sources": [
+        {
+          "label": "CSO meal times",
+          "url": "https://www.csoinc.org/housing-homeless-services"
+        },
+        {
+          "label": "Location details",
+          "url": "https://hedfuel.azurewebsites.net/iShelters.aspx"
+        },
+        {
+          "label": "More western Massachusetts meal sites",
+          "url": "https://www.foodbankwma.org/get-help/food-finder/"
+        }
+      ],
+      "keywords": "free meals homeless shelter",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "mass-211-service-referrals",
+      "tab": "help",
+      "name": "Mass 211 service referrals",
+      "category": "Housing & Utilities",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "Call to find local help with shelter, child care, transportation or utilities. Referrals are free and confidential. Use the toll-free number if your phone cannot reach 211.",
+      "needs": [
+        "bills"
+      ],
+      "hours": "Every day, 24 hours.",
+      "phones": [
+        {
+          "number": "211",
+          "tel": "211",
+          "label": "Local"
+        },
+        {
+          "number": "877-211-6277",
+          "tel": "+18772116277",
+          "label": "Toll-free"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Mass 211 services",
+          "url": "https://mass211.org/"
+        },
+        {
+          "label": "Phone and hours",
+          "url": "https://mass211.org/about-us"
+        }
+      ],
+      "keywords": "childcare heat fuel energy electricity day care family",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "emergency-housing-costs-raft",
+      "tab": "help",
+      "name": "Emergency housing costs (RAFT)",
+      "category": "Housing & Utilities",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "At risk of losing your home? Ask about help with rent, utilities, a mortgage or moving costs. Income must be below 50% of the local median, or below 60% if you are at risk of domestic violence. Other rules apply.",
+      "needs": [
+        "bills"
+      ],
+      "hours": "Mass 211 takes general questions 24 hours a day. Apply through the state page.",
+      "phones": [
+        {
+          "number": "877-211-6277",
+          "tel": "+18772116277",
+          "label": "Mass 211"
+        },
+        {
+          "number": "508-370-6277",
+          "tel": "+15083706277",
+          "label": "TTY"
+        }
+      ],
+      "sources": [
+        {
+          "label": "State RAFT application",
+          "url": "https://www.mass.gov/how-to/apply-for-raft-emergency-help-for-housing-costs"
+        },
+        {
+          "label": "Mass 211 hours",
+          "url": "https://mass211.org/about-us"
+        }
+      ],
+      "keywords": "utility shutoff eviction foreclosure homeless",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "heating-bills-heap",
+      "tab": "help",
+      "name": "Heating bills (HEAP)",
+      "category": "Housing & Utilities",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "Renters and homeowners can apply each year, even when heat is included in rent. The income limit is 60% of the state median. Ask your local agency what income counts and which other rules apply.",
+      "needs": [
+        "bills"
+      ],
+      "hours": "Heating season runs Nov 1–Apr 30. Call the Cold Relief Heatline to find your agency.",
+      "phones": [
+        {
+          "number": "800-632-8175",
+          "tel": "+18006328175"
+        }
+      ],
+      "sources": [
+        {
+          "label": "State heating assistance",
+          "url": "https://www.mass.gov/info-details/learn-about-home-energy-assistance-heap"
+        }
+      ],
+      "keywords": "winter fuel energy gas electric utilities",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "office-of-housing-stability",
+      "tab": "help",
+      "name": "Office of Housing Stability",
+      "category": "Housing & Utilities",
+      "area": "Boston",
+      "cities": [
+        "boston"
+      ],
+      "description": "Boston tenants facing eviction or displacement because of a fire, natural disaster or condemnation can call for help. Check where to go before visiting.",
+      "needs": [
+        "bills"
+      ],
+      "hours": "Mon–Fri, 9 am–5 pm.",
+      "address": "26 Court Street, Boston, MA 02108",
+      "phones": [
+        {
+          "number": "617-635-4200",
+          "tel": "+16176354200"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Boston housing assistance",
+          "url": "https://www.boston.gov/departments/housing/office-housing-stability"
+        }
+      ],
+      "keywords": "landlord emergency housing crisis rent",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "central-massachusetts-housing-alliance",
+      "tab": "help",
+      "name": "Central Massachusetts Housing Alliance",
+      "category": "Housing & Utilities",
+      "area": "Worcester",
+      "cities": [
+        "worcester"
+      ],
+      "description": "Ask for extension 172 for housing counseling. For a RAFT application, tenants should bring photo ID, proof of housing such as a lease and proof of the crisis, such as a shutoff notice.",
+      "needs": [
+        "bills"
+      ],
+      "hours": "Walk in for RAFT on Tue, 9:30–11:30 am or Wed, 1–3 pm.",
+      "address": "18 Chestnut Street, first floor, Worcester, MA",
+      "phones": [
+        {
+          "number": "508-752-5519",
+          "tel": "+15087525519"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Housing counseling and walk-in hours",
+          "url": "https://www.cmhaonline.org/h-c"
+        },
+        {
+          "label": "State RAFT eligibility",
+          "url": "https://www.mass.gov/how-to/apply-for-raft-emergency-help-for-housing-costs"
+        }
+      ],
+      "keywords": "mortgage rent eviction CMHA utilities",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "way-finders-housing-center",
+      "tab": "help",
+      "name": "Way Finders Housing Center",
+      "category": "Housing & Utilities",
+      "area": "Springfield",
+      "cities": [
+        "springfield"
+      ],
+      "description": "Get help with a RAFT application or a shelter referral. For RAFT, visit Mon or Wed, 8:30 am–1 pm. Friday mornings are for general help only. Afternoon visits require an appointment.",
+      "needs": [
+        "bills"
+      ],
+      "hours": "Call Mon, Wed or Thu, 9 am–4 pm. Lobby closed Tue and Thu.",
+      "address": "1780 Main Street, Springfield, MA 01103",
+      "phones": [
+        {
+          "number": "413-233-1500",
+          "tel": "+14132331500",
+          "label": "Phone"
+        },
+        {
+          "number": "413-233-1699",
+          "tel": "+14132331699",
+          "label": "TDD"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Way Finders hours",
+          "url": "https://www.wayfinders.org/housing-help/housing-centers/"
+        },
+        {
+          "label": "Rental assistance",
+          "url": "https://www.wayfinders.org/housing-help/emergency-and-rental-assistance/"
+        },
+        {
+          "label": "State RAFT eligibility",
+          "url": "https://www.mass.gov/how-to/apply-for-raft-emergency-help-for-housing-costs"
+        }
+      ],
+      "keywords": "eviction rent mortgage housing emergency utilities",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "greater-boston-legal-services",
+      "tab": "help",
+      "name": "Greater Boston Legal Services",
+      "category": "Legal Help",
+      "area": "Boston",
+      "cities": [
+        "boston"
+      ],
+      "description": "For people with low incomes in Boston and nearby communities. Exceptions may apply. For housing cases other than shelter, use the housing line. Ask for an interpreter if needed.",
+      "hours": "General intake by phone Mon–Fri, 9:30 am–12:30 pm. Walk in Mon or Thu, 1:30–4 pm. Housing line Mon–Fri, 9 am–5 pm.",
+      "address": "197 Friend Street, Boston, MA 02114",
+      "phones": [
+        {
+          "number": "617-371-1234",
+          "tel": "+16173711234",
+          "label": "General"
+        },
+        {
+          "number": "617-603-1807",
+          "tel": "+16176031807",
+          "label": "Housing"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Legal intake hours",
+          "url": "https://www.gbls.org/about-us/locations-and-directions"
+        },
+        {
+          "label": "Who qualifies and towns served",
+          "url": "https://www.gbls.org/get-legal-help/do-i-qualify"
+        }
+      ],
+      "keywords": "lawyer benefits eviction tenants interpreter",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "community-legal-aid",
+      "tab": "help",
+      "name": "Community Legal Aid",
+      "category": "Legal Help",
+      "area": "Central and western Massachusetts",
+      "cities": [
+        "worcester",
+        "springfield"
+      ],
+      "description": "Call about civil legal problems. Income and cash limits generally apply. Exceptions include some cases for people 60 or older, crime victims and tenants facing illegal discrimination. Have hearing dates and deadlines ready. Interpreters are free.",
+      "hours": "Phone intake Mon, Tue, Thu and Fri, 9:30 am–12:15 pm. Wed, 1:30–4:15 pm.",
+      "address": "370 Main Street, Suite 300, Worcester, MA 01608 · One Monarch Place, Suite 400, Springfield, MA 01144",
+      "phones": [
+        {
+          "number": "855-252-5342",
+          "tel": "+18552525342",
+          "label": "Intake"
+        },
+        {
+          "number": "508-755-3260",
+          "tel": "+15087553260",
+          "label": "TTY"
+        }
+      ],
+      "sources": [
+        {
+          "label": "How to apply",
+          "url": "https://communitylegal.org/get-help/"
+        },
+        {
+          "label": "Eligibility and documents",
+          "url": "https://communitylegal.org/get-help/before-you-apply/"
+        },
+        {
+          "label": "Offices",
+          "url": "https://communitylegal.org/contact/"
+        }
+      ],
+      "keywords": "housing civil lawyer legal aid low income",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "masshealth-coverage",
+      "tab": "help",
+      "name": "MassHealth coverage",
+      "category": "Health & Older Adults",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "Call for help choosing the right application for health or dental coverage. Age, household and long-term care needs can change which form you need. Interpreters are available.",
+      "needs": [
+        "health"
+      ],
+      "hours": "Staff Mon–Fri, 8 am–5 pm. Self-service in English and Spanish 24 hours a day.",
+      "phones": [
+        {
+          "number": "800-841-2900",
+          "tel": "+18008412900",
+          "label": "Phone"
+        },
+        {
+          "number": "711",
+          "tel": "711",
+          "label": "TTY"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Health coverage applications",
+          "url": "https://www.mass.gov/how-to/apply-for-masshealth-the-health-safety-net-or-the-childrens-medical-security-plan"
+        },
+        {
+          "label": "Seniors and long-term care",
+          "url": "https://www.mass.gov/how-to/apply-for-masshealth-coverage-for-seniors-and-people-of-any-age-who-need-long-term-care-services"
+        }
+      ],
+      "keywords": "healthcare insurance Medicaid doctor children benefits",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "health-care-for-the-homeless",
+      "tab": "help",
+      "name": "Health Care for the Homeless",
+      "category": "Health & Older Adults",
+      "area": "Boston",
+      "cities": [
+        "boston"
+      ],
+      "description": "The city lists medical services at Jean Yawkey Place for people experiencing homelessness. Call to check whether you need an appointment and when to arrive.",
+      "needs": [
+        "health"
+      ],
+      "hours": "The city lists Mon–Fri, 7 am–4 pm.",
+      "address": "780 Albany Street, Boston, MA 02118",
+      "phones": [
+        {
+          "number": "857-654-1600",
+          "tel": "+18576541600"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Boston medical services directory",
+          "url": "https://www.boston.gov/departments/housing/services-those-experiencing-homeless"
+        }
+      ],
+      "keywords": "healthcare clinic doctor",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "age-strong-commission",
+      "tab": "help",
+      "name": "Age Strong Commission",
+      "category": "Health & Older Adults",
+      "area": "Boston",
+      "cities": [
+        "boston"
+      ],
+      "description": "Boston residents age 55 and older can request an appointment with an advocate for help finding local services and programs.",
+      "needs": [
+        "health"
+      ],
+      "hours": "Mon–Fri, 9 am–5 pm.",
+      "address": "1 City Hall Square, Room 271, Boston, MA 02201",
+      "phones": [
+        {
+          "number": "617-635-4366",
+          "tel": "+16176354366"
+        }
+      ],
+      "sources": [
+        {
+          "label": "City services for older adults",
+          "url": "https://www.boston.gov/departments/age-strong-commission"
+        }
+      ],
+      "keywords": "seniors elder aging",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "va-help-finding-shelter",
+      "tab": "help",
+      "name": "VA help finding shelter",
+      "category": "Veterans & Families",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "Veterans who are homeless or about to lose housing can call the National Call Center for Homeless Veterans. It connects you to the nearest VA. Calls are free and confidential.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "Every day, 24 hours.",
+      "phones": [
+        {
+          "number": "877-424-3838",
+          "tel": "+18774243838"
+        }
+      ],
+      "sources": [
+        {
+          "label": "VA housing help",
+          "url": "https://department.va.gov/homeless/"
+        }
+      ],
+      "keywords": "military rent homelessness overnight",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "veterans-service-officers",
+      "tab": "help",
+      "name": "Veterans’ Service Officers",
+      "category": "Veterans & Families",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "Search by city, town or ZIP code. A local officer helps eligible veterans and dependents apply for state benefits, including Chapter 115 financial assistance. For state questions, call the Executive Office of Veterans Services.",
+      "hours": "State phone line Mon–Fri, 9 am–5 pm. Local hours vary.",
+      "phones": [
+        {
+          "number": "617-210-5480",
+          "tel": "+16172105480"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Find your local officer",
+          "url": "https://www.mass.gov/info-details/find-your-local-veterans-service-officer-vso"
+        },
+        {
+          "label": "State veterans office",
+          "url": "https://www.mass.gov/orgs/executive-office-of-veterans-services"
+        }
+      ],
+      "keywords": "military service family financial aid VSO",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "boston-veterans-services",
+      "tab": "help",
+      "name": "Boston Veterans Services",
+      "category": "Veterans & Families",
+      "area": "Boston",
+      "cities": [
+        "boston"
+      ],
+      "description": "Ask about food assistance for veterans and their families or Chapter 115 financial assistance.",
+      "hours": "Mon–Fri, 8:15 am–4:15 pm.",
+      "address": "26 Court Street, 5th floor, Boston, MA 02108",
+      "phones": [
+        {
+          "number": "617-635-3026",
+          "tel": "+16176353026"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Boston veterans benefits",
+          "url": "https://www.boston.gov/departments/veterans-services"
+        }
+      ],
+      "keywords": "military family groceries",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "veterans-inc",
+      "tab": "help",
+      "name": "Veterans Inc.",
+      "category": "Veterans & Families",
+      "area": "Worcester",
+      "cities": [
+        "worcester"
+      ],
+      "description": "Veterans and their families can call about emergency, transitional or longer-term housing. Ask about eligibility and placement before traveling.",
+      "needs": [
+        "sleep"
+      ],
+      "hours": "Phone answered 24 hours a day.",
+      "address": "69 Grove Street, Worcester, MA 01605",
+      "phones": [
+        {
+          "number": "800-482-2565",
+          "tel": "+18004822565"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Request assistance",
+          "url": "https://www.veteransinc.org/application-for-services/"
+        },
+        {
+          "label": "Housing programs",
+          "url": "https://www.veteransinc.org/services/housing-programs/"
+        }
+      ],
+      "keywords": "military family homeless shelter",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "find-a-masshire-career-center",
+      "tab": "help",
+      "name": "Find a MassHire Career Center",
+      "category": "Jobs, Computers & Travel",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "Job seekers and employers can use the state directory to find a nearby center. Call the Department of Career Services with questions.",
+      "needs": [
+        "job"
+      ],
+      "hours": "State office Mon–Fri, 8:30 am–4:30 pm. Center hours vary.",
+      "phones": [
+        {
+          "number": "617-626-5300",
+          "tel": "+16176265300"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MassHire locations",
+          "url": "https://www.mass.gov/info-details/masshire-career-center-locations"
+        },
+        {
+          "label": "State career services office",
+          "url": "https://www.mass.gov/orgs/masshire-department-of-career-services"
+        }
+      ],
+      "keywords": "work employment training",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "masshire-downtown-boston",
+      "tab": "help",
+      "name": "MassHire Downtown Boston",
+      "category": "Jobs, Computers & Travel",
+      "area": "Boston",
+      "cities": [
+        "boston"
+      ],
+      "description": "Job seekers can use free job search resources, computers, printers and scanners. Ask about training. The accessible entrance is on Franklin Street. Elevators are available.",
+      "needs": [
+        "job"
+      ],
+      "hours": "Mon–Fri, 9 am–5 pm.",
+      "address": "75 Federal Street, 3rd floor, Boston, MA 02110",
+      "phones": [
+        {
+          "number": "617-399-3100",
+          "tel": "+16173993100"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Downtown career center",
+          "url": "https://www.mass.gov/locations/masshire-downtown-boston-career-center"
+        }
+      ],
+      "keywords": "work employment wheelchair",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "masshire-worcester",
+      "tab": "help",
+      "name": "MassHire Worcester",
+      "category": "Jobs, Computers & Travel",
+      "area": "Worcester",
+      "cities": [
+        "worcester"
+      ],
+      "description": "Job seekers can get free help finding work and ask about training. Young adults can also ask for career counseling. Use the main entrance and take the elevator to the third floor.",
+      "needs": [
+        "job"
+      ],
+      "hours": "Mon–Thu, 8:45 am–4:30 pm. Fri, 9:45 am–4:30 pm.",
+      "address": "554 Main Street, Suite 300, Worcester, MA 01608",
+      "phones": [
+        {
+          "number": "508-799-1600",
+          "tel": "+15087991600"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Worcester career center",
+          "url": "https://www.mass.gov/locations/masshire-worcester-career-center"
+        }
+      ],
+      "keywords": "work employment wheelchair",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "masshire-springfield",
+      "tab": "help",
+      "name": "MassHire Springfield",
+      "category": "Jobs, Computers & Travel",
+      "area": "Springfield",
+      "cities": [
+        "springfield"
+      ],
+      "description": "Job seekers in Hampden County can ask about training and use free job search resources, computers, printers and scanners.",
+      "needs": [
+        "job"
+      ],
+      "hours": "Mon–Wed and Fri, 8:30 am–4:30 pm. Thu, 8:30 am–3 pm.",
+      "address": "95 Liberty Street, Springfield, MA 01103",
+      "phones": [
+        {
+          "number": "413-858-2800",
+          "tel": "+14138582800"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Springfield career center",
+          "url": "https://www.mass.gov/locations/masshire-springfield-career-center"
+        }
+      ],
+      "keywords": "work employment",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "boston-public-library",
+      "tab": "help",
+      "name": "Boston Public Library",
+      "category": "Jobs, Computers & Travel",
+      "area": "Boston",
+      "cities": [
+        "boston"
+      ],
+      "description": "The Central Library in Copley Square has computers, printing and scanning. Some computer use requires a library card or visitor account. Check for holiday closures before visiting.",
+      "needs": [
+        "job"
+      ],
+      "hours": "Regular hours Mon–Thu, 9 am–8 pm. Fri and Sat, 9 am–5 pm. Sun, 11 am–5 pm.",
+      "address": "700 Boylston Street, Boston, MA 02116",
+      "phones": [
+        {
+          "number": "617-536-5400",
+          "tel": "+16175365400"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Central Library hours and closures",
+          "url": "https://www.bpl.org/locations/central/"
+        },
+        {
+          "label": "Computer access policy",
+          "url": "https://www.bpl.org/about-the-bpl/official-policies/computer-and-network-use/"
+        }
+      ],
+      "keywords": "internet printer",
+      "verified": "2026-12-31"
+    },
+    {
+      "id": "reduced-mbta-fares",
+      "tab": "help",
+      "name": "Reduced MBTA fares",
+      "category": "Jobs, Computers & Travel",
+      "area": "Statewide",
+      "cities": [
+        "state"
+      ],
+      "description": "Massachusetts residents ages 18–64 with a government-issued ID and an approved benefit such as SNAP may qualify. For in-person applications, bring photo ID and proof of enrollment. Check the list of accepted documents first.",
+      "needs": [
+        "job"
+      ],
+      "hours": "MBTA support Mon–Fri, 6:30 am–8 pm.",
+      "phones": [
+        {
+          "number": "617-222-3200",
+          "tel": "+16172223200",
+          "label": "Support"
+        },
+        {
+          "number": "711",
+          "tel": "711",
+          "label": "TTY"
+        }
+      ],
+      "sources": [
+        {
+          "label": "MBTA eligibility and application",
+          "url": "https://www.mbta.com/fares/reduced/income-eligible"
+        }
+      ],
+      "keywords": "bus subway train ferry public transportation transit CharlieCard discount",
+      "verified": "2026-12-31"
+    }
+  ]
+}
